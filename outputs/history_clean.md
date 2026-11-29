@@ -7,7 +7,11 @@
 
 ### Health / Recovery
 
-- Total kcal burned: 159
+- Steps: 20469
+- Distance: 16.59 km
+- Total kcal burned: 3301
+- Resting heart rate: 46 bpm
+- Sleep: 7.75 h asleep (7.82 h in bed, deep 0.97 h, REM 1.40 h, awake 0.07 h)
 
 **Week 6 · Day 5**
 Finished: 2026-11-28 10:07:07
