@@ -8230,12 +8230,12 @@ Comparison baseline: December 2026 Competition - Ren v1 / Week 7
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
 | Days with data | 7 | 1 | ↑ 6 |
-| Avg steps/day | 10976 | - | n/a |
-| Avg distance/day | 7.67km | - | n/a |
-| Avg kcal/day | 2871 | 159 | ↑ 2712 |
-| Avg bodyweight | 76.8kg | - | n/a |
-| Avg resting HR | 42.6bpm | - | n/a |
-| Avg sleep | 7.09h | - | n/a |
+| Avg steps/day | 10976 | 6622 | ↑ 4354 |
+| Avg distance/day | 7.67km | 5.57km | ↑ 2.10km |
+| Avg kcal/day | 2871 | 2582 | ↑ 289 |
+| Avg bodyweight | 76.8kg | 81.5kg | ↓ 4.7kg |
+| Avg resting HR | 42.6bpm | 45bpm | ↓ 2.4bpm |
+| Avg sleep | 7.09h | 6.88h | ↑ 0.21h |
 
 - Latest health date in period: 2025-05-01
 
@@ -8294,12 +8294,12 @@ Comparison baseline: December 2026 Competition - Ren v1 / Week 6
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
 | Days with data | 1 | 6 | ↓ 5 |
-| Avg steps/day | - | 7364 | n/a |
-| Avg distance/day | -km | 5.99km | n/a |
-| Avg kcal/day | 159 | 2589 | ↓ 2430 |
-| Avg bodyweight | -kg | 80.9kg | n/a |
-| Avg resting HR | -bpm | 46.8bpm | n/a |
-| Avg sleep | -h | 6.87h | n/a |
+| Avg steps/day | 6622 | 7364 | ↓ 742 |
+| Avg distance/day | 5.57km | 5.99km | ↓ 0.42km |
+| Avg kcal/day | 2582 | 2589 | ↓ 7 |
+| Avg bodyweight | 81.5kg | 80.9kg | ↑ 0.6kg |
+| Avg resting HR | 45bpm | 46.8bpm | ↓ 1.8bpm |
+| Avg sleep | 6.88h | 6.87h | ↑ 0.01h |
 
 - Latest health date in period: 2026-11-30
 
