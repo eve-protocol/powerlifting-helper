@@ -4,9 +4,9 @@
 
 | Metric | Value |
 |--------|-------|
-| Date Range | 2024-12-28 → 2026-11-30 |
-| Training Days | 486 |
-| Total Sets | 5811 |
+| Date Range | 2024-12-28 → 2026-12-01 |
+| Training Days | 487 |
+| Total Sets | 5819 |
 
 > **PR Freshness Legend:** 🟢 <3 months • 🟡 3-6 months • 🟠 6-9 months • 🔴 9-12 months • 🟣 >1 year
 
@@ -41,8 +41,8 @@
 
 W49:
   Squat    │███████ 1580kg
-  Bench    │▓▓▓▓▓▓ 1410kg
-  Deadlift │ 0kg
+  Bench    │▓▓▓▓▓▓▓▓▓▓ 2160kg
+  Deadlift │░░░░░░ 1485kg
 
 W48:
   Squat    │████████████████████ 4450kg

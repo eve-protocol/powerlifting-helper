@@ -5,6 +5,70 @@
 Stress score = reps × weight_kg × intensity² × RPE factor. Intensity uses rolling actual-single references, not e1RM.
 Estimated stress uses target reps/RPE with target load when available, otherwise logged load. Real stress uses logged reps/load/RPE.
 
+## 2026-12
+
+Comparison baseline: 2026-11
+
+### Bench family
+
+| Metric | Current | Previous | Delta |
+|---|---:|---:|---:|
+| Sessions | 1 | 17 | ↓ 16 |
+| Total sets | 3 | 53 | ↓ 50 |
+| Avg sets/session | 3 | 3.12 | ↓ 0.12 |
+| Avg RPE | 7.50 | 7.45 | ↑ 0.05 |
+| Avg load | 50kg | 101.5kg | ↓ 51.5kg |
+| Tonnage | 750kg | 23807.5kg | ↓ 23057.5kg |
+| Avg tonnage/session | 750kg | 1400.4kg | ↓ 650.4kg |
+| Estimated stress | 92 | 10765 | ↓ 10672 |
+| Real stress | 83 | 11502 | ↓ 11419 |
+| Avg est stress/session | 92 | 633 | ↓ 541 |
+| Avg real stress/session | 83 | 677 | ↓ 594 |
+
+- Top single: -
+- Previous top single: 130kg x 1 @ 8
+- Top single delta: n/a (only meaningful when the variation is comparable)
+- Top work set: 50kg x 5 @ 7.50
+- Previous top work set: 127.5kg x 3 @ 8.50
+- Top work-set delta: n/a (only meaningful when the rep scheme is comparable)
+
+### Deadlift family
+
+| Metric | Current | Previous | Delta |
+|---|---:|---:|---:|
+| Sessions | 1 | 8 | ↓ 7 |
+| Total sets | 3 | 32 | ↓ 29 |
+| Avg sets/session | 3 | 4 | ↓ 1 |
+| Avg RPE | 7.33 | 6.90 | ↑ 0.43 |
+| Avg load | 165kg | 157.8kg | ↑ 7.2kg |
+| Tonnage | 1485kg | 20295kg | ↓ 18810kg |
+| Avg tonnage/session | 1485kg | 2536.9kg | ↓ 1051.9kg |
+| Estimated stress | 733 | 9441 | ↓ 8708 |
+| Real stress | 876 | 9299 | ↓ 8423 |
+| Avg est stress/session | 733 | 1180 | ↓ 447 |
+| Avg real stress/session | 876 | 1162 | ↓ 286 |
+
+- Top single: -
+- Previous top single: -
+- Top single delta: n/a (only meaningful when the variation is comparable)
+- Top work set: 165kg x 3 @ 7
+- Previous top work set: 185kg x 2 @ 8.50
+- Top work-set delta: n/a (only meaningful when the rep scheme is comparable)
+
+### Health / Recovery
+
+| Metric | Current | Previous | Delta |
+|---|---:|---:|---:|
+| Days with data | 1 | 30 | ↓ 29 |
+| Avg steps/day | 31 | 9469 | ↓ 9438 |
+| Avg distance/day | 0.03km | 7.80km | ↓ 7.77km |
+| Avg kcal/day | 159 | 2604 | ↓ 2445 |
+| Avg bodyweight | -kg | 80.7kg | n/a |
+| Avg resting HR | -bpm | 46.3bpm | n/a |
+| Avg sleep | -h | 6.82h | n/a |
+
+- Latest health date in period: 2026-12-01
+
 ## 2026-11
 
 Comparison baseline: 2026-10

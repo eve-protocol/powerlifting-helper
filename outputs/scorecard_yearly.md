@@ -36,17 +36,17 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 192 | 213 | ↓ 21 |
-| Total sets | 555 | 825 | ↓ 270 |
+| Sessions | 193 | 213 | ↓ 20 |
+| Total sets | 558 | 825 | ↓ 267 |
 | Avg sets/session | 2.89 | 3.87 | ↓ 0.98 |
 | Avg RPE | 7.73 | 8.26 | ↓ 0.53 |
-| Avg load | 98.7kg | 94.6kg | ↑ 4.1kg |
-| Tonnage | 221101kg | 350252.5kg | ↓ 129151.5kg |
-| Avg tonnage/session | 1151.6kg | 1644.4kg | ↓ 492.8kg |
-| Estimated stress | 79433 | 85325 | ↓ 5892 |
-| Real stress | 115113 | 183652 | ↓ 68539 |
-| Avg est stress/session | 414 | 401 | ↑ 13 |
-| Avg real stress/session | 600 | 862 | ↓ 263 |
+| Avg load | 98.5kg | 94.6kg | ↑ 3.9kg |
+| Tonnage | 221851kg | 350252.5kg | ↓ 128401.5kg |
+| Avg tonnage/session | 1149.5kg | 1644.4kg | ↓ 494.9kg |
+| Estimated stress | 79525 | 85325 | ↓ 5800 |
+| Real stress | 115196 | 183652 | ↓ 68456 |
+| Avg est stress/session | 412 | 401 | ↑ 11 |
+| Avg real stress/session | 597 | 862 | ↓ 265 |
 
 - Top single: 142.5kg x 1 @ 9.50
 - Previous top single: 132.5kg x 1 @ 10
@@ -59,16 +59,16 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 108 | 162 | ↓ 54 |
-| Total sets | 354 | 610 | ↓ 256 |
+| Sessions | 109 | 162 | ↓ 53 |
+| Total sets | 357 | 610 | ↓ 253 |
 | Avg sets/session | 3.28 | 3.77 | ↓ 0.49 |
 | Avg RPE | 7.43 | 7.56 | ↓ 0.13 |
 | Avg load | 162.1kg | 145.1kg | ↑ 17kg |
-| Tonnage | 192067kg | 369142.5kg | ↓ 177075.5kg |
-| Avg tonnage/session | 1778.4kg | 2278.7kg | ↓ 500.3kg |
-| Estimated stress | 82820 | 77436 | ↑ 5384 |
-| Real stress | 99726 | 138049 | ↓ 38323 |
-| Avg est stress/session | 767 | 478 | ↑ 289 |
+| Tonnage | 193552kg | 369142.5kg | ↓ 175590.5kg |
+| Avg tonnage/session | 1775.7kg | 2278.7kg | ↓ 503kg |
+| Estimated stress | 83553 | 77436 | ↑ 6117 |
+| Real stress | 100602 | 138049 | ↓ 37447 |
+| Avg est stress/session | 766 | 478 | ↑ 288 |
 | Avg real stress/session | 923 | 852 | ↑ 71 |
 
 - Top single: 195kg x 1 @ 9.50
