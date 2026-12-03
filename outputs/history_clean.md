@@ -3,13 +3,52 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-02
+
+### Health / Recovery
+
+- Steps: 11
+- Distance: 0.01 km
+- Total kcal burned: 236
+
+**Week 7 · Day 3**
+Finished: 2026-12-02 15:15:07
+
+### Squat (Low Bar)
+
+  Set 1: 170.0kg x 2 @ RPE 8.5 [target RPE: 7.5-8.5] [est_stress=303, real_stress=334]
+  Set 2: 145.0kg x 5 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=359, real_stress=423]
+  Set 3: 145.0kg x 5 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=359, real_stress=423]
+
+### Bench Press (Barbell)
+
+  Set 1: 135.0kg x 1 @ RPE 8.5 [target RPE: 7-8] [est_stress=109, real_stress=133]
+  Set 2: 127.5kg x 2 @ RPE 8.5 [target RPE: 7.5-8.5] [est_stress=204, real_stress=225]
+  Set 3: 115.0kg x 4 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=228, real_stress=270]
+  Set 4: 115.0kg x 4 @ RPE 7 [target RPE: 6-7.5] [est_stress=228, real_stress=240]
+  Set 5: 115.0kg x 4 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=228, real_stress=270]
+
+### Pull-Up (Weighted)
+
+  Set 1: 27.5kg x 4 @ RPE 7 [target RPE: 6.5-7.5]
+  Set 2: 27.5kg x 4 @ RPE 7.5 [target RPE: 6.5-7.5]
+  Set 3: 27.5kg x 4 @ RPE 7.5 [target RPE: 6.5-7.5]
+
+### Cable Crunch
+
+  Set 1: 95.5kg x 12 @ RPE 8.5 [target RPE: 6.5-7.5]
+  Set 2: 91.0kg x 12 @ RPE 6.5 [target RPE: 6.5-7.5]
+
 ## 2026-12-01
 
 ### Health / Recovery
 
-- Steps: 31
-- Distance: 0.03 km
-- Total kcal burned: 159
+- Steps: 8751
+- Distance: 7.24 km
+- Total kcal burned: 2584
+- Weight: 80.7 kg
+- Resting heart rate: 49 bpm
+- Sleep: 6.45 h asleep (7.42 h in bed, deep 0.90 h, REM 0.65 h, awake 0.97 h)
 
 **Week 7 · Day 2**
 Finished: 2026-12-01 15:14:47

@@ -13,17 +13,17 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 143 | 165 | ↓ 22 |
-| Total sets | 412 | 637 | ↓ 225 |
+| Sessions | 144 | 165 | ↓ 21 |
+| Total sets | 415 | 637 | ↓ 222 |
 | Avg sets/session | 2.88 | 3.86 | ↓ 0.98 |
-| Avg RPE | 7.27 | 7.66 | ↓ 0.39 |
-| Avg load | 140.3kg | 130.4kg | ↑ 9.9kg |
-| Tonnage | 214897.5kg | 310632kg | ↓ 95734.5kg |
-| Avg tonnage/session | 1502.8kg | 1882.6kg | ↓ 379.8kg |
-| Estimated stress | 84030 | 85231 | ↓ 1201 |
-| Real stress | 98253 | 175452 | ↓ 77199 |
-| Avg est stress/session | 588 | 516 | ↑ 71 |
-| Avg real stress/session | 687 | 1063 | ↓ 376 |
+| Avg RPE | 7.28 | 7.66 | ↓ 0.38 |
+| Avg load | 140.4kg | 130.4kg | ↑ 10kg |
+| Tonnage | 216687.5kg | 310632kg | ↓ 93944.5kg |
+| Avg tonnage/session | 1504.8kg | 1882.6kg | ↓ 377.8kg |
+| Estimated stress | 85050 | 85231 | ↓ 180 |
+| Real stress | 99434 | 175452 | ↓ 76018 |
+| Avg est stress/session | 591 | 516 | ↑ 74 |
+| Avg real stress/session | 690 | 1063 | ↓ 373 |
 
 - Top single: 180kg x 1 @ 10
 - Previous top single: 172.5kg x 1 @ 10
@@ -36,17 +36,17 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 193 | 213 | ↓ 20 |
-| Total sets | 558 | 825 | ↓ 267 |
-| Avg sets/session | 2.89 | 3.87 | ↓ 0.98 |
+| Sessions | 194 | 213 | ↓ 19 |
+| Total sets | 563 | 825 | ↓ 262 |
+| Avg sets/session | 2.90 | 3.87 | ↓ 0.97 |
 | Avg RPE | 7.73 | 8.26 | ↓ 0.53 |
-| Avg load | 98.5kg | 94.6kg | ↑ 3.9kg |
-| Tonnage | 221851kg | 350252.5kg | ↓ 128401.5kg |
-| Avg tonnage/session | 1149.5kg | 1644.4kg | ↓ 494.9kg |
-| Estimated stress | 79525 | 85325 | ↓ 5800 |
-| Real stress | 115196 | 183652 | ↓ 68456 |
-| Avg est stress/session | 412 | 401 | ↑ 11 |
-| Avg real stress/session | 597 | 862 | ↓ 265 |
+| Avg load | 98.7kg | 94.6kg | ↑ 4.1kg |
+| Tonnage | 223621kg | 350252.5kg | ↓ 126631.5kg |
+| Avg tonnage/session | 1152.7kg | 1644.4kg | ↓ 491.7kg |
+| Estimated stress | 80524 | 85325 | ↓ 4801 |
+| Real stress | 116333 | 183652 | ↓ 67319 |
+| Avg est stress/session | 415 | 401 | ↑ 14 |
+| Avg real stress/session | 600 | 862 | ↓ 262 |
 
 - Top single: 142.5kg x 1 @ 9.50
 - Previous top single: 132.5kg x 1 @ 10
@@ -82,15 +82,15 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Days with data | 335 | 365 | ↓ 30 |
-| Avg steps/day | 10524 | 8049 | ↑ 2475 |
+| Days with data | 336 | 365 | ↓ 29 |
+| Avg steps/day | 10519 | 8049 | ↑ 2470 |
 | Avg distance/day | 8.51km | 5.93km | ↑ 2.58km |
-| Avg kcal/day | 2493 | 2304 | ↑ 189 |
+| Avg kcal/day | 2494 | 2304 | ↑ 190 |
 | Avg bodyweight | 78.8kg | 76.8kg | ↑ 1.9kg |
 | Avg resting HR | 44bpm | 43.1bpm | ↑ 0.9bpm |
 | Avg sleep | 6.91h | 7.35h | ↓ 0.44h |
 
-- Latest health date in period: 2026-12-01
+- Latest health date in period: 2026-12-02
 
 ## 2025
 
