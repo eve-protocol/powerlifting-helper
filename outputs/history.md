@@ -4,9 +4,9 @@
 
 | Metric | Value |
 |--------|-------|
-| Date Range | 2024-12-28 → 2026-12-02 |
-| Training Days | 488 |
-| Total Sets | 5832 |
+| Date Range | 2024-12-28 → 2026-12-03 |
+| Training Days | 489 |
+| Total Sets | 5842 |
 
 > **PR Freshness Legend:** 🟢 <3 months • 🟡 3-6 months • 🟠 6-9 months • 🔴 9-12 months • 🟣 >1 year
 

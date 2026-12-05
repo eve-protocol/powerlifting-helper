@@ -1,6 +1,6 @@
 # Last 12 Weeks Training History
 
-**Period:** 2026-09-14 to 2026-12-02
+**Period:** 2026-09-14 to 2026-12-03
 ---
 
 ## Format Guide
@@ -241,6 +241,37 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 **Cable Crunch**
 - Set 1: 12 × 96kg @ RPE 8.5 [target_reps=12, target_intensity=[6.5, 7.5]RPE_range; est_stress=-; real_stress=-]
 - Set 2: 12 × 91kg @ RPE 6.5 [target_reps=12, target_intensity=[6.5, 7.5]RPE_range; est_stress=-; real_stress=-]
+
+### 2026-12-03 (Thursday)
+
+### Health / Recovery
+
+- Steps: 3264
+- Distance: 2.64 km
+- Total kcal burned: 2296
+- Weight: 81.6 kg
+- Resting heart rate: 49 bpm
+- Sleep: 4.92 h asleep (4.95 h in bed, deep 0.43 h, REM 1 h, awake 0.03 h)
+
+**Chest Fly (Machine)**
+- Set 1: 12 × 40kg @ RPE 6 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 45kg @ RPE 8.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Lateral Raise (Cable)**
+- Set 1: 12 × 15kg @ RPE 8 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 15kg @ RPE 9.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Rear Delt Fly (Cable)**
+- Set 1: 8 × 15kg @ RPE 8 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 8 × 15kg @ RPE 8 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Tricep Pushdown (Cable)**
+- Set 1: 10 × 70kg @ RPE 7 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 10 × 70kg @ RPE 7.5 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Bicep Curl (Dumbbell)**
+- Set 1: 10 × 13kg @ RPE 7 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 10 × 13kg @ RPE 7.5 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 
 ---
 

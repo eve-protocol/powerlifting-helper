@@ -3,6 +3,45 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-03
+
+### Health / Recovery
+
+- Steps: 3264
+- Distance: 2.64 km
+- Total kcal burned: 2296
+- Weight: 81.6 kg
+- Resting heart rate: 49 bpm
+- Sleep: 4.92 h asleep (4.95 h in bed, deep 0.43 h, REM 1 h, awake 0.03 h)
+
+**Week 7 · Day 4**
+Finished: 2026-12-03 17:16:01
+
+### Chest Fly (Machine)
+
+  Set 1: 40.0kg x 12 @ RPE 6 [target RPE: 7-8]
+  Set 2: 45.0kg x 12 @ RPE 8.5 [target RPE: 7-8]
+
+### Lateral Raise (Cable)
+
+  Set 1: 15.0kg x 12 @ RPE 8 [target RPE: 7-8]
+  Set 2: 15.0kg x 12 @ RPE 9.5 [target RPE: 7-8]
+
+### Rear Delt Fly (Cable)
+
+  Set 1: 15.0kg x 8 @ RPE 8 [target: 12 reps, target RPE: 7-8]
+  Set 2: 15.0kg x 8 @ RPE 8 [target: 12 reps, target RPE: 7-8]
+
+### Tricep Pushdown (Cable)
+
+  Set 1: 70.0kg x 10 @ RPE 7 [target RPE: 7-8]
+  Set 2: 70.0kg x 10 @ RPE 7.5 [target RPE: 7-8]
+
+### Bicep Curl (Dumbbell)
+
+  Set 1: 13.5kg x 10 @ RPE 7 [target RPE: 7-8]
+  Set 2: 13.5kg x 10 @ RPE 7.5 [target RPE: 7-8]
+
 ## 2026-12-02
 
 ### Health / Recovery
