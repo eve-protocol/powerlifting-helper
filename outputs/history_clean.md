@@ -3,6 +3,38 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-05
+
+### Health / Recovery
+
+- Steps: 12
+- Distance: 0.01 km
+- Total kcal burned: 340
+
+**Week 7 · Day 5**
+Finished: 2026-12-05 09:51:42
+
+### Sumo Deadlift (Barbell)
+
+  Set 1: 185.0kg x 2 @ RPE 8.5 [target RPE: 7.5-8.5] [est_stress=317, real_stress=348]
+  Set 2: 162.5kg x 5 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=409, real_stress=483]
+  Set 3: 162.5kg x 5 @ RPE 7 [target RPE: 6-7.5] [est_stress=409, real_stress=429]
+
+### Romanian Deadlift (Barbell)
+
+  Set 1: 145.0kg x 7 @ RPE 7 [target: 6 reps, target RPE: 6-7] [est_stress=332, real_stress=427]
+  Set 2: 147.5kg x 6 @ RPE 7.5 [target RPE: 6-7] [est_stress=349, real_stress=433]
+
+### Squat (Low Bar)
+
+  Set 1: 145.0kg x 4 @ RPE 6.5 [target RPE: 5.5-6.5] [est_stress=245, real_stress=273]
+  Set 2: 145.0kg x 4 @ RPE 6.5 [target RPE: 5.5-6.5] [est_stress=245, real_stress=273]
+
+### Spoto Press
+
+  Set 1: 117.5kg x 5 @ RPE 7 [target RPE: 6-7.5] [est_stress=305, real_stress=320]
+  Set 2: 117.5kg x 5 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=305, real_stress=359]
+
 ## 2026-12-03
 
 ### Health / Recovery
