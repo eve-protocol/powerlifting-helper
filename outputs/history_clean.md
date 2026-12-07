@@ -3,6 +3,45 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-07
+
+### Health / Recovery
+
+- Steps: 9
+- Distance: 0.01 km
+- Total kcal burned: 340
+
+**Week 8 · Day 1**
+Finished: 2026-12-07 15:16:00
+
+### Tempo Squat (Barbell)
+
+  Set 1: 125.0kg x 4 [target RPE: 6-7] [est_stress=175, real_stress=-]
+  Set 2: 127.5kg x 4 @ RPE 6 [target RPE: 6-7] [est_stress=186, real_stress=166]
+  Set 3: 127.5kg x 4 @ RPE 6.5 [target RPE: 6-7] [est_stress=186, real_stress=186]
+
+### Bench Press (Barbell)
+
+  Set 1: 130.0kg x 1 @ RPE 7 [target RPE: 6-7] [est_stress=78, real_stress=87]
+  Set 2: 112.5kg x 4 [target RPE: 6-7] [est_stress=203, real_stress=-]
+  Set 3: 115.0kg x 4 @ RPE 7 [target RPE: 6-7] [est_stress=217, real_stress=240]
+  Set 4: 112.5kg x 4 @ RPE 6 [target RPE: 6-7] [est_stress=203, real_stress=182]
+
+### Pull-Up (Weighted)
+
+  Set 1: 25.0kg x 4 @ RPE 7 [target RPE: 6-7]
+  Set 2: 25.0kg x 4 @ RPE 7 [target RPE: 6-7]
+
+### Leg Extension
+
+  Set 1: 97.5kg x 12 @ RPE 6 [target RPE: 6-6.5]
+  Set 2: 97.5kg x 12 @ RPE 6 [target RPE: 6-6.5]
+
+### Hip Thrust (Machine)
+
+  Set 1: 154.0kg x 10 @ RPE 6 [target RPE: 6-6.5]
+  Set 2: 154.0kg x 10 @ RPE 6.5 [target RPE: 6-6.5]
+
 ## 2026-12-05
 
 ### Health / Recovery
