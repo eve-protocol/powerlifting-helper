@@ -13,15 +13,15 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 146 | 165 | ↓ 19 |
-| Total sets | 420 | 637 | ↓ 217 |
+| Sessions | 147 | 165 | ↓ 18 |
+| Total sets | 423 | 637 | ↓ 214 |
 | Avg sets/session | 2.88 | 3.86 | ↓ 0.98 |
-| Avg RPE | 7.27 | 7.66 | ↓ 0.39 |
-| Avg load | 140.3kg | 130.4kg | ↑ 9.9kg |
-| Tonnage | 219367.5kg | 310632kg | ↓ 91264.5kg |
-| Avg tonnage/session | 1502.5kg | 1882.6kg | ↓ 380.1kg |
-| Estimated stress | 86086 | 85231 | ↑ 855 |
-| Real stress | 100331 | 175452 | ↓ 75121 |
+| Avg RPE | 7.26 | 7.66 | ↓ 0.40 |
+| Avg load | 140.4kg | 130.4kg | ↑ 10kg |
+| Tonnage | 220587.5kg | 310632kg | ↓ 90044.5kg |
+| Avg tonnage/session | 1500.6kg | 1882.6kg | ↓ 382kg |
+| Estimated stress | 86722 | 85231 | ↑ 1491 |
+| Real stress | 100991 | 175452 | ↓ 74461 |
 | Avg est stress/session | 590 | 516 | ↑ 73 |
 | Avg real stress/session | 687 | 1063 | ↓ 376 |
 
@@ -36,17 +36,17 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 197 | 213 | ↓ 16 |
-| Total sets | 571 | 825 | ↓ 254 |
-| Avg sets/session | 2.90 | 3.87 | ↓ 0.97 |
-| Avg RPE | 7.73 | 8.26 | ↓ 0.53 |
-| Avg load | 98.7kg | 94.6kg | ↑ 4.1kg |
-| Tonnage | 226736kg | 350252.5kg | ↓ 123516.5kg |
-| Avg tonnage/session | 1150.9kg | 1644.4kg | ↓ 493.5kg |
-| Estimated stress | 81868 | 85325 | ↓ 3457 |
-| Real stress | 117521 | 183652 | ↓ 66131 |
+| Sessions | 198 | 213 | ↓ 15 |
+| Total sets | 573 | 825 | ↓ 252 |
+| Avg sets/session | 2.89 | 3.87 | ↓ 0.98 |
+| Avg RPE | 7.72 | 8.26 | ↓ 0.54 |
+| Avg load | 98.8kg | 94.6kg | ↑ 4.2kg |
+| Tonnage | 227696kg | 350252.5kg | ↓ 122556.5kg |
+| Avg tonnage/session | 1150kg | 1644.4kg | ↓ 494.4kg |
+| Estimated stress | 82362 | 85325 | ↓ 2964 |
+| Real stress | 118099 | 183652 | ↓ 65553 |
 | Avg est stress/session | 416 | 401 | ↑ 15 |
-| Avg real stress/session | 597 | 862 | ↓ 266 |
+| Avg real stress/session | 596 | 862 | ↓ 266 |
 
 - Top single: 142.5kg x 1 @ 9.50
 - Previous top single: 132.5kg x 1 @ 10
