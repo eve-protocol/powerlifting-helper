@@ -54,7 +54,10 @@ def calculate_weekly_workload(program):
             metrics = summary[workout["week"]]["lifts"][family]
             sets = exercise.get("sets", [])
             increment = config.get("plate_increment_kg", 2.5)
-            top_bounds = set_weight_bounds(sets[0], plate_increment=increment) if sets else None
+            # A command single may precede the triple that anchors the backoffs.
+            top = next((s for s in sets if s.get('target') == 3
+                        and s.get('load_percent_of') != 'actual top triple'), None)
+            top_bounds = set_weight_bounds(top, plate_increment=increment) if top else None
             for prescription in sets:
                 metrics["sets"] += 1
                 metrics["reps"] += prescription["target"]
