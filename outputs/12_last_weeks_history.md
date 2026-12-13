@@ -236,7 +236,12 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 
 ### Health / Recovery
 
-- Total kcal burned: 230
+- Steps: 14427
+- Distance: 11.72 km
+- Total kcal burned: 3710
+- Weight: 81.4 kg
+- Resting heart rate: 48 bpm
+- Sleep: 8.22 h asleep (8.60 h in bed, deep 0.87 h, REM 1.57 h, awake 0.38 h)
 
 **Squat (Low Bar)**
 - Set 1: 1 × 170kg @ RPE - [no_target; est_stress=-; real_stress=-]
