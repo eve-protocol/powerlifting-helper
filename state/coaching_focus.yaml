@@ -1,77 +1,62 @@
-id: grinchmas_rep_led_2026_v1
-created: '2026-10-19'
+id: april_590_v4
+created: '2026-12-13'
 status: active
-previous_focus_archive: state/coaching_focus_2026_jul_oct.yaml
+previous_focus_archive: state/coaching_focus_2026_grinchmas.yaml
+competition_date: '2027-04-17'
 global_goal: >
-  Prepare for the December 12, 2026 Grinchmas competition with heavy competition-lift
-  practice supported by productive rep work and controlled late-block bench-only command singles. Preserve
-  legal squat depth, genuine bench commands and repeatable sumo starts and lockouts.
-  The October 17 reported mock-meet total was 512.5kg with unverified squat/bench
-  legality; the 200kg deadlift third failed at the floor. Do not mistake historical
-  planning inputs for current demonstrated maxima.
-program: december_2026_competition_v1
-competition_date: '2026-12-12'
+  Back Alley Barbell Classic, 83 kg. December meet 187.5/137.5/210 (535).
+  Aim 200/150/240 (590); 600 stretch. Neither is a forced attempt ladder.
+  Monitor morning weight trend before China. No automatic age or travel discounts.
+programs:
+  april_2027_1_v1: W1-4, re-entry / accumulation and calibration
+  april_2027_2_v1: W5-11, reset / volume / strength and calibration
+  april_2027_3_v1: W12-15, competition order and pre-travel week
+  april_2027_4_v1: W16-18, China then Toronto taper and meet
 schedule:
-  training_days: [monday, tuesday, wednesday, thursday, saturday]
-  friday_and_sunday: rest
-  week_8_thursday_and_friday: rest
-  monday: Week 1 completed primary bench; Weeks 2-7 gym tempo squat, secondary command bench and pull-ups, condo legs later; meet week keeps taper
-  tuesday: paused sumo, primary incline dumbbell and row; Week 1 completed RDL stays historical, Weeks 2-7 omit it
-  wednesday: Weeks 2-7 primary low-bar squat then primary competition bench with genuine commands, pull-ups and selected accessory; meet-week easy bench
-  thursday: condo chest, shoulders, arms and alternating machine adductor
-  saturday: Week 1 sumo/squat/Spoto; Weeks 2-7 sumo top plus two backoffs, two easy RDLs, light squat, Spoto
+  normal: Mon Tue Wed Thu Sat; ordered program workouts override weekdays. Read global_week and planned_date.
+  exceptions: W15 Mon primary bench, Tue primary sumo, Wed upper, Thu primary squat SBD instead of condo. W16-17 three flexible sessions. W18 Mon-Wed train, Thu/Fri rest, Sat meet. Stop after meet; no automatic replay.
 loading:
-  rule: >
-    The YAML kg and percentage ranges are directional anchors. Today's symptoms,
-    warm-ups, legal positions and prescribed RPE determine the actual load.
-    Week 1 is easy but rep-rich after the mock meet; do not add proof attempts.
-    Top triples in Weeks 1-3 build into Week 4's hardest first-wave triples
-    @8-8.5, then Week 5 deliberately resets top effort to @7-7.5 with productive
-    backoff fours. Weeks 6-7 rebuild on doubles and retain normal main-lift rep
-    work, adding only one Wednesday bench command single before the existing double.
-    Week 8 is the sole main-lift taper: Monday's easy bench single replaces its double.
-  backoffs: >
-    Calculate Weeks 1-5 primary backoffs from the actual top triple using the
-    current week's 90/90/89/88/90% starting ratios, then lower
-    loads if longer reps exceed the backoff effort cap; do not force tonnage.
-  adjustment: >
-    Monday secondary bench follows the first-wave build, Week 5 reset, and Weeks 6-7 rebuild, but adjusts to genuine pause quality and RPE 6-7, never a fixed 105kg ceiling. Wednesday primary bench top/backoffs follow squat and are chosen from post-squat warm-ups and written RPE, not guaranteed kg. An isolated slow set without pain or positional failure is not a cycle rewrite.
-    Adjust remaining work minimally when effort/positions require it. Stop heavy
-    retries after a miss, escalating pain or significant technical failure.
+  start: >
+    Use percentage x named input, nearest 2.5 kg. Compare exact and adjacent loads, reps,
+    effort, session order and technique at each DA. Inputs 187.5/140/215 initially are
+    estimates, not new PRs. Later inputs are illustrative; rebase from actual performances.
+  targets: >
+    RPE ranges have floors AND ceilings. Clean 5-5.5 against 6-7 defaults to adding
+    weight on remaining sets unless execution or demonstrated drift justifies holding.
+    Correct repeated undershoots in the next starting call. Adjust overshoots proportionately.
+    Recalculate backoffs from actual rep top, never preceding command single. Count work already done.
+  tests: >
+    Only marked REP TEST tops W4/W11 are variable reps. App 6/4 are forecasts, caps 8/5.
+    Technical squat and deadlift at 9-9.5, paused bench last clean rep with safeties/spotter,
+    no deliberate misses. Record predicted reserve mid-set, actual valid reps, residual effort.
+    Check against stronger historical sets and next performance before inferring a max.
+  volume: >
+    Harder tops, easier productive backoffs. Aim <=10% SBD tonnage drop on hard weeks
+    and between W2-7 / W8-11 / W12-17 averages. Taper at least half normal W2-17
+    tonnage; check W17, sets, reps and SBD plus RDL separately. Exclude attempts.
+    No forcing volume through escalating pain, failed positions or travel disruption.
 squat:
-  variation: >
-    Monday three-second tempo uses the SAME wider low-bar competition stance and
-    squat shoes, controlled descent to legal depth and normal strong ascent.
-    Wednesday is primary low bar; Saturday is light low bar. Do not import
-    narrow-stance or high-bar knee-forward cues from the prior cycle.
-  main_cue: Reach legal depth consistently; chest and hips rise together.
-  evaluation: Obtain a side or useful quarter angle for heavy depth assessment; front video alone cannot certify depth.
+  main_cue: Intermediate low bar in squat shoes for six weeks. Track heel width, toe angle, back comfort, legal depth, hips and chest rising together. Two-count pause variation.
 bench:
-  priority: >
-    Completed Week 1 had Monday primary bench. In normal Weeks 2-7 Wednesday is
-    primary competition squat AND primary competition bench, with its prescribed
-    top triple/double and backoffs immediately after squat; Weeks 6-7 precede the
-    bench double with one bounded command single. Monday is low-cost
-    command bench. Both use a motionless competition pause with stable touch point,
-    leg drive and press symmetry. Week 8 retains its low-fatigue taper timing;
-    its Monday bench single replaces, rather than adds to, the former double.
-    Saturday Spoto preserves bottom-range tension and leg-drive timing.
-    Tuesday incline DB is a primary progression with per-hand loads.
-  main_cue: Settle at the touch point, wait for the pause, then press back.
+  main_cue: Consistent eye and rack position, comfortable full left elbow extension before Start, still chest pause, complete lockout and Rack. Three-count variation distinct from commands.
 deadlift:
-  priority: >
-    Tuesday paused sumo stops for a true second at the top edge of the knee with
-    bar/legs connected; its three sets in Weeks 2-7 need no fourth merely because
-    RDL moved. Saturday sumo is the heavy primary pull, followed immediately by
-    two bounded RDL sixes before light squat and Spoto from Week 2. October 17's
-    190kg make and 200kg floor-break miss call for repeatable start setup AND
-    stacked knee-to-lockout mechanics, not an assumption that floor strength is
-    already solved. Keep RDL easy and remove it first if later Saturday positions
-    or Monday tempo squat suffer. Do not make up the moved RDL on Tuesday.
-  main_cue: Wedge to break the floor; stay connected through the knee and finish stacked.
+  main_cue: More toe-out to open knees, hips under, firm grip and straight elbows, brace upper back against imagined downward pressure. Reset each rep. RDL immediately after sumo when listed.
 accessories:
-  normal: Three sets per programmed movement in Weeks 1-6 except RDL at two; pull-ups and primary incline have their own progressions.
-  later: Week 7 eases accessories to two sets; Week 8 retains only the programmed easy support.
-  machines: Calibrate exact local setups at the prescribed RPE; no assumed cross-machine kg equivalence.
-  progression: Use smallest available stack/DB increment next comparable exposure once all prescribed sets/reps are controlled at or below mid-band RPE; otherwise repeat load and improve quality. Build Weeks 2-4, ease Week 5 by about half an RPE point where applicable, rebuild Weeks 6-7. No failure or invented machine kg targets.
-  no_makeup: Never compress skipped support work into the next session.
+  rules: >
+    Incline kg per hand; pull-up kg external. Progress smallest step after clean sets at or below
+    mid-range. Crunch Mon and laterals Tue at Back Alley. Flexible condo Thu; prioritize hip thrust,
+    extension, adductor, pushdown. Swaps/skips fine; no makeup. Hip thrust total added plates;
+    condo leg extension stack in lb. Do not transfer machine settings.
+travel: >
+  Mar 27-Apr 10, Shanghai first five days then mobile. Check dates against Toronto sync.
+  Full A/B/C preferred. Short: primary 3x4 backoffs and secondary 3x4 except C sumo 2x3.
+  Two days: primary S+B plus 2x3 sumo, primary D then 2x4 S and 3x4 B. One day: SBD
+  tops with two backoff fours each. Support at 6-7. Replace, do not stack sessions.
+weekly_review: >
+  At each closing workout proactively report KEEP / PUSH / ADJUST per lift in the weekly note
+  and reply. Compare planned vs actual sets, reps, kg, RPE and execution against 2-3 comparable
+  sessions. Check symptoms, accessory interference and travel separately. Give exact next loads,
+  evidence and boundaries. After W4 and W11 explicitly recalibrate before the next block.
+  If a change is warranted give the smallest exact old-to-new prescription, volume impact,
+  success criterion and review date. Get approval before persistent edits. If no review exists,
+  do it at the next DA. Never rewrite completed sessions.

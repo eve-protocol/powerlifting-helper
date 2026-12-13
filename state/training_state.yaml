@@ -7,11 +7,14 @@ training_days:
 - thursday
 - saturday
 block_sequence:
-- december_2026_competition_v1
-current_block: december_2026_competition_v1
+- april_2027_1_v1
+- april_2027_2_v1
+- april_2027_3_v1
+- april_2027_4_v1
+current_block: april_2027_1_v1
 completed_workouts_in_current_block: 0
 last_completed_date: '2026-12-12'
 progression_mode: explicit
-active_coaching_focus: grinchmas_rep_led_2026_v1
-cycle_start_date: '2026-10-19'
-competition_date: '2026-12-12'
+active_coaching_focus: april_590_v4
+cycle_start_date: '2026-12-14'
+competition_date: '2027-04-17'
