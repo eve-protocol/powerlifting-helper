@@ -1,0 +1,1847 @@
+name: April 590 - 3 Competition
+description: Ren | W12-15 of 18. Kg are starting estimates. REP TEST titles signal variable reps, app integers are forecasts;
+  follow coaching brief. Global weeks in titles.
+weeks: 4
+days_per_week: 5
+planned_start_date: '2027-03-01'
+competition_date: '2027-04-17'
+workload_summary:
+  scope_note: SBD and variations only. Anchor estimates; tests at forecast reps. Excludes RDL, other support and meet attempts.
+  families:
+    Squat:
+    - Squat (Low Bar)
+    - Squat (Paused)
+    Bench:
+    - Bench Press (Barbell)
+    - Bench Press (Paused)
+    Deadlift:
+    - Sumo Deadlift (Barbell)
+    - Sumo Deadlift (Paused)
+  plate_increment_kg: 2.5
+  exclude_workouts: []
+workouts:
+- week: 1
+  day: 1
+  global_week: 12
+  planned_date: '2027-03-01'
+  name: W12 Mon Mar 01 - Pause S+B / weighted pulls + crunch
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Paused)
+    role: secondary
+    intent: Same stance; two counts at legal depth, stay braced.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 135
+      load_percent: 68.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 135
+      load_percent: 68.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 135
+      load_percent: 68.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+  - name: Bench Press (Paused)
+    role: secondary
+    intent: Three still counts on chest. Full comfortable extension before descent.
+    sets:
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 107.5
+      load_percent: 72.9
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 107.5
+      load_percent: 72.9
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 107.5
+      load_percent: 72.9
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+  - name: Pull-Up (Weighted)
+    role: accessory
+    intent: Added kg only. Dead hang to clear chin; keep ROM.
+    sets:
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 22.5
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 22.5
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 22.5
+  - name: Cable Crunch
+    role: accessory
+    intent: Cable or optional oblique variation. Back Alley only; calibrate local stack. Flexible, no makeup.
+    sets:
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+- week: 1
+  day: 2
+  global_week: 12
+  planned_date: '2027-03-02'
+  name: W12 Tue Mar 02 - Sumo skill / incline / row + laterals
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Sumo Deadlift (Paused)
+    role: secondary
+    intent: Same sumo setup; pause just clear of floor without losing upper-back tension.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 160
+      load_percent: 69.6
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 160
+      load_percent: 69.6
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 160
+      load_percent: 69.6
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+  - name: Incline Bench Press (Dumbbell)
+    role: primary
+    intent: Primary incline, kg per hand. Use available DB step.
+    sets:
+    - target: 5
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 45
+    - target: 5
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 45
+    - target: 5
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 45
+  - name: Seated Row (Cable)
+    role: accessory
+    intent: Same station only. Progress controlled reps.
+    sets:
+    - target: 10
+      rpe:
+      - 6.5
+      - 7.5
+    - target: 10
+      rpe:
+      - 6.5
+      - 7.5
+    - target: 10
+      rpe:
+      - 6.5
+      - 7.5
+  - name: Lateral Raise (Cable)
+    role: accessory
+    intent: Strict cable raises. Back Alley only; calibrate local stack. Flexible, no makeup.
+    sets:
+    - target: 15
+      rpe:
+      - 6
+      - 7
+    - target: 15
+      rpe:
+      - 6
+      - 7
+    - target: 15
+      rpe:
+      - 6
+      - 7
+- week: 1
+  day: 3
+  global_week: 12
+  planned_date: '2027-03-03'
+  name: W12 Wed Mar 03 - S+B primary / weighted pulls
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Low Bar)
+    role: primary
+    intent: Intermediate stance, heels, low bar. Legal depth; hips and chest together. Top then backoffs from actual top kg,
+      nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 3
+      rpe:
+      - 7
+      - 7.5
+      target_weight_kg: 165.0
+      load_percent: 84
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 142.5
+      load_percent: 87
+      load_percent_of: actual top triple
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 142.5
+      load_percent: 87
+      load_percent_of: actual top triple
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 142.5
+      load_percent: 87
+      load_percent_of: actual top triple
+  - name: Bench Press (Barbell)
+    role: primary
+    intent: Competition pause; full comfortable left extension before Start and at finish. Consistent rack landmark; wait
+      for Press and Rack. Top then backoffs from actual top kg, nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 3
+      rpe:
+      - 7
+      - 7.5
+      target_weight_kg: 125.0
+      load_percent: 85
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110.0
+      load_percent: 87
+      load_percent_of: actual top triple
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110.0
+      load_percent: 87
+      load_percent_of: actual top triple
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110.0
+      load_percent: 87
+      load_percent_of: actual top triple
+  - name: Pull-Up (Weighted)
+    role: accessory
+    intent: Added kg only. Dead hang to clear chin; keep ROM.
+    sets:
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 25
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 25
+- week: 1
+  day: 4
+  global_week: 12
+  planned_date: '2027-03-04'
+  name: W12 Thu Mar 04 - Condo | flexible menu
+  intent: Prefer first four. Swap, superset or skip freely. No makeup. Reverse hyper or obliques optional.
+  priority: optional
+  exercises:
+  - name: Hip Thrust (Machine)
+    role: accessory
+    intent: Total added plates, not carriage or per side.
+    sets:
+    - target: 10
+      rpe:
+      - 6
+      - 7
+    - target: 10
+      rpe:
+      - 6
+      - 7
+    - target: 10
+      rpe:
+      - 6
+      - 7
+  - name: Leg Extension
+    role: accessory
+    intent: Condo stack in lb; match unilateral/bilateral setup.
+    sets:
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+  - name: Hip Adductor (Machine)
+    role: accessory
+    intent: Machine or RowErg; no forced stretch.
+    sets:
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+  - name: Tricep Pushdown (Cable)
+    role: accessory
+    intent: Cable; elbow comfortable.
+    sets:
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+  - name: Chest Fly (Machine)
+    role: accessory
+    intent: Controlled stretch.
+    sets:
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+  - name: Bicep Curl (Dumbbell)
+    role: accessory
+    intent: DB or hammer curl.
+    sets:
+    - target: 10
+      rpe:
+      - 6
+      - 7
+    - target: 10
+      rpe:
+      - 6
+      - 7
+    - target: 10
+      rpe:
+      - 6
+      - 7
+- week: 1
+  day: 5
+  global_week: 12
+  planned_date: '2027-03-06'
+  name: W12 Sat Mar 06 - SBD / RDL
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Low Bar)
+    role: secondary
+    intent: Intermediate stance, heels, low bar. Legal depth; hips and chest together.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 145
+      load_percent: 73.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 145
+      load_percent: 73.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 145
+      load_percent: 73.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+  - name: Bench Press (Barbell)
+    role: secondary
+    intent: Competition pause; full comfortable left extension before Start and at finish. Consistent rack landmark; wait
+      for Press and Rack.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 115
+      load_percent: 78.0
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 115
+      load_percent: 78.0
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 115
+      load_percent: 78.0
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+  - name: Sumo Deadlift (Barbell)
+    role: primary
+    intent: Turn toes out enough to open knees; grip firmly, elbows straight, resist upper-back pressure. Reset each rep.
+      Top then backoffs from actual top kg, nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 3
+      rpe:
+      - 7
+      - 7.5
+      target_weight_kg: 192.5
+      load_percent: 84
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 170.0
+      load_percent: 88
+      load_percent_of: actual top triple
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 170.0
+      load_percent: 88
+      load_percent_of: actual top triple
+  - name: Romanian Deadlift (Barbell)
+    role: accessory
+    intent: Immediately after sumo, same platform. Controlled hinge, no grip test.
+    sets:
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 137.5
+      load_percent: 59.8
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 137.5
+      load_percent: 59.8
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+- week: 2
+  day: 1
+  global_week: 13
+  planned_date: '2027-03-08'
+  name: W13 Mon Mar 08 - Pause S+B / weighted pulls + crunch
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Paused)
+    role: secondary
+    intent: Same stance; two counts at legal depth, stay braced.
+    sets:
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 142.5
+      load_percent: 72.2
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 142.5
+      load_percent: 72.2
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 142.5
+      load_percent: 72.2
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+  - name: Bench Press (Paused)
+    role: secondary
+    intent: Three still counts on chest. Full comfortable extension before descent.
+    sets:
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110
+      load_percent: 74.6
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110
+      load_percent: 74.6
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110
+      load_percent: 74.6
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+  - name: Pull-Up (Weighted)
+    role: accessory
+    intent: Added kg only. Dead hang to clear chin; keep ROM.
+    sets:
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+  - name: Cable Crunch
+    role: accessory
+    intent: Cable or optional oblique variation. Back Alley only; calibrate local stack. Flexible, no makeup.
+    sets:
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+- week: 2
+  day: 2
+  global_week: 13
+  planned_date: '2027-03-09'
+  name: W13 Tue Mar 09 - Sumo skill / incline / row + laterals
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Sumo Deadlift (Paused)
+    role: secondary
+    intent: Same sumo setup; pause just clear of floor without losing upper-back tension.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 165
+      load_percent: 71.7
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 165
+      load_percent: 71.7
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 165
+      load_percent: 71.7
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+  - name: Incline Bench Press (Dumbbell)
+    role: primary
+    intent: Primary incline, kg per hand. Use available DB step.
+    sets:
+    - target: 5
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 50
+    - target: 5
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 50
+    - target: 5
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 50
+  - name: Seated Row (Cable)
+    role: accessory
+    intent: Same station only. Progress controlled reps.
+    sets:
+    - target: 10
+      rpe:
+      - 7.0
+      - 8.0
+    - target: 10
+      rpe:
+      - 7.0
+      - 8.0
+    - target: 10
+      rpe:
+      - 7.0
+      - 8.0
+  - name: Lateral Raise (Cable)
+    role: accessory
+    intent: Strict cable raises. Back Alley only; calibrate local stack. Flexible, no makeup.
+    sets:
+    - target: 15
+      rpe:
+      - 7
+      - 8
+    - target: 15
+      rpe:
+      - 7
+      - 8
+    - target: 15
+      rpe:
+      - 7
+      - 8
+- week: 2
+  day: 3
+  global_week: 13
+  planned_date: '2027-03-10'
+  name: W13 Wed Mar 10 - S+B primary / weighted pulls
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Low Bar)
+    role: primary
+    intent: Intermediate stance, heels, low bar. Legal depth; hips and chest together. Top then backoffs from actual top kg,
+      nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 3
+      rpe:
+      - 8
+      - 8.5
+      target_weight_kg: 175.0
+      load_percent: 88.5
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150.0
+      load_percent: 85
+      load_percent_of: actual top triple
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150.0
+      load_percent: 85
+      load_percent_of: actual top triple
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150.0
+      load_percent: 85
+      load_percent_of: actual top triple
+  - name: Bench Press (Barbell)
+    role: primary
+    intent: Competition pause; full comfortable left extension before Start and at finish. Consistent rack landmark; wait
+      for Press and Rack. Top then backoffs from actual top kg, nearest 2.5; adjust both ways to effort. First single is command
+      practice. Calculate backoffs from the following rep top, not single.
+    sets:
+    - target: 1
+      rpe:
+      - 7
+      - 8
+      target_weight_kg: 137.5
+      load_percent: 93.2
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 3
+      rpe:
+      - 8
+      - 8.5
+      target_weight_kg: 132.5
+      load_percent: 89
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      load_percent: 85
+      load_percent_of: actual top triple
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      load_percent: 85
+      load_percent_of: actual top triple
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      load_percent: 85
+      load_percent_of: actual top triple
+  - name: Pull-Up (Weighted)
+    role: accessory
+    intent: Added kg only. Dead hang to clear chin; keep ROM.
+    sets:
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+- week: 2
+  day: 4
+  global_week: 13
+  planned_date: '2027-03-11'
+  name: W13 Thu Mar 11 - Condo | flexible menu
+  intent: Prefer first four. Swap, superset or skip freely. No makeup. Reverse hyper or obliques optional.
+  priority: optional
+  exercises:
+  - name: Hip Thrust (Machine)
+    role: accessory
+    intent: Total added plates, not carriage or per side.
+    sets:
+    - target: 10
+      rpe:
+      - 6
+      - 7.5
+    - target: 10
+      rpe:
+      - 6
+      - 7.5
+    - target: 10
+      rpe:
+      - 6
+      - 7.5
+  - name: Leg Extension
+    role: accessory
+    intent: Condo stack in lb; match unilateral/bilateral setup.
+    sets:
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+  - name: Hip Adductor (Machine)
+    role: accessory
+    intent: Machine or RowErg; no forced stretch.
+    sets:
+    - target: 12
+      rpe:
+      - 6
+      - 7.5
+    - target: 12
+      rpe:
+      - 6
+      - 7.5
+    - target: 12
+      rpe:
+      - 6
+      - 7.5
+  - name: Tricep Pushdown (Cable)
+    role: accessory
+    intent: Cable; elbow comfortable.
+    sets:
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+  - name: Chest Fly (Machine)
+    role: accessory
+    intent: Controlled stretch.
+    sets:
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+  - name: Bicep Curl (Dumbbell)
+    role: accessory
+    intent: DB or hammer curl.
+    sets:
+    - target: 10
+      rpe:
+      - 7
+      - 8
+    - target: 10
+      rpe:
+      - 7
+      - 8
+    - target: 10
+      rpe:
+      - 7
+      - 8
+- week: 2
+  day: 5
+  global_week: 13
+  planned_date: '2027-03-13'
+  name: W13 Sat Mar 13 - SBD / RDL
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Low Bar)
+    role: secondary
+    intent: Intermediate stance, heels, low bar. Legal depth; hips and chest together.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150
+      load_percent: 75.9
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150
+      load_percent: 75.9
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150
+      load_percent: 75.9
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+  - name: Bench Press (Barbell)
+    role: secondary
+    intent: Competition pause; full comfortable left extension before Start and at finish. Consistent rack landmark; wait
+      for Press and Rack.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 120
+      load_percent: 81.4
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 120
+      load_percent: 81.4
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 120
+      load_percent: 81.4
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+  - name: Sumo Deadlift (Barbell)
+    role: primary
+    intent: Turn toes out enough to open knees; grip firmly, elbows straight, resist upper-back pressure. Reset each rep.
+      Top then backoffs from actual top kg, nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 3
+      rpe:
+      - 8
+      - 8.5
+      target_weight_kg: 202.5
+      load_percent: 88
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 175.0
+      load_percent: 86
+      load_percent_of: actual top triple
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 175.0
+      load_percent: 86
+      load_percent_of: actual top triple
+  - name: Romanian Deadlift (Barbell)
+    role: accessory
+    intent: Immediately after sumo, same platform. Controlled hinge, no grip test.
+    sets:
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 145
+      load_percent: 63.0
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 145
+      load_percent: 63.0
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+- week: 3
+  day: 1
+  global_week: 14
+  planned_date: '2027-03-15'
+  name: W14 Mon Mar 15 - Pause S+B / weighted pulls + crunch
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Paused)
+    role: secondary
+    intent: Same stance; two counts at legal depth, stay braced.
+    sets:
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 145
+      load_percent: 73.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 145
+      load_percent: 73.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 145
+      load_percent: 73.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+  - name: Bench Press (Paused)
+    role: secondary
+    intent: Three still counts on chest. Full comfortable extension before descent.
+    sets:
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110
+      load_percent: 74.6
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110
+      load_percent: 74.6
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110
+      load_percent: 74.6
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+  - name: Pull-Up (Weighted)
+    role: accessory
+    intent: Added kg only. Dead hang to clear chin; keep ROM.
+    sets:
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+  - name: Cable Crunch
+    role: accessory
+    intent: Cable or optional oblique variation. Back Alley only; calibrate local stack. Flexible, no makeup.
+    sets:
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+- week: 3
+  day: 2
+  global_week: 14
+  planned_date: '2027-03-16'
+  name: W14 Tue Mar 16 - Sumo skill / incline / row + laterals
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Sumo Deadlift (Paused)
+    role: secondary
+    intent: Same sumo setup; pause just clear of floor without losing upper-back tension.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 165
+      load_percent: 71.7
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 165
+      load_percent: 71.7
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 165
+      load_percent: 71.7
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+  - name: Incline Bench Press (Dumbbell)
+    role: primary
+    intent: Primary incline, kg per hand. Use available DB step.
+    sets:
+    - target: 5
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 50
+    - target: 5
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 50
+    - target: 5
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 50
+  - name: Seated Row (Cable)
+    role: accessory
+    intent: Same station only. Progress controlled reps.
+    sets:
+    - target: 10
+      rpe:
+      - 7.0
+      - 8.0
+    - target: 10
+      rpe:
+      - 7.0
+      - 8.0
+    - target: 10
+      rpe:
+      - 7.0
+      - 8.0
+  - name: Lateral Raise (Cable)
+    role: accessory
+    intent: Strict cable raises. Back Alley only; calibrate local stack. Flexible, no makeup.
+    sets:
+    - target: 15
+      rpe:
+      - 7
+      - 8
+    - target: 15
+      rpe:
+      - 7
+      - 8
+- week: 3
+  day: 3
+  global_week: 14
+  planned_date: '2027-03-17'
+  name: W14 Wed Mar 17 - S+B primary / weighted pulls
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Low Bar)
+    role: primary
+    intent: Intermediate stance, heels, low bar. Legal depth; hips and chest together. Top then backoffs from actual top kg,
+      nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 2
+      rpe:
+      - 8.5
+      - 9.0
+      target_weight_kg: 182.5
+      load_percent: 92.5
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150.0
+      load_percent: 82.5
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150.0
+      load_percent: 82.5
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150.0
+      load_percent: 82.5
+      load_percent_of: actual top double
+  - name: Bench Press (Barbell)
+    role: primary
+    intent: Competition pause; full comfortable left extension before Start and at finish. Consistent rack landmark; wait
+      for Press and Rack. Top then backoffs from actual top kg, nearest 2.5; adjust both ways to effort. First single is command
+      practice. Calculate backoffs from the following rep top, not single.
+    sets:
+    - target: 1
+      rpe:
+      - 7
+      - 8
+      target_weight_kg: 140
+      load_percent: 94.9
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 2
+      rpe:
+      - 8.5
+      - 9.0
+      target_weight_kg: 137.5
+      load_percent: 93
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      load_percent: 82.5
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      load_percent: 82.5
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      load_percent: 82.5
+      load_percent_of: actual top double
+  - name: Pull-Up (Weighted)
+    role: accessory
+    intent: Added kg only. Dead hang to clear chin; keep ROM.
+    sets:
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+    - target: 4
+      rpe:
+      - 7.0
+      - 8.0
+      target_weight_kg: 27.5
+- week: 3
+  day: 4
+  global_week: 14
+  planned_date: '2027-03-18'
+  name: W14 Thu Mar 18 - Condo | flexible menu
+  intent: Prefer first four. Swap, superset or skip freely. No makeup. Reverse hyper or obliques optional.
+  priority: optional
+  exercises:
+  - name: Hip Thrust (Machine)
+    role: accessory
+    intent: Total added plates, not carriage or per side.
+    sets:
+    - target: 10
+      rpe:
+      - 6
+      - 7.5
+    - target: 10
+      rpe:
+      - 6
+      - 7.5
+  - name: Leg Extension
+    role: accessory
+    intent: Condo stack in lb; match unilateral/bilateral setup.
+    sets:
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+  - name: Hip Adductor (Machine)
+    role: accessory
+    intent: Machine or RowErg; no forced stretch.
+    sets:
+    - target: 12
+      rpe:
+      - 6
+      - 7.5
+    - target: 12
+      rpe:
+      - 6
+      - 7.5
+  - name: Tricep Pushdown (Cable)
+    role: accessory
+    intent: Cable; elbow comfortable.
+    sets:
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+  - name: Chest Fly (Machine)
+    role: accessory
+    intent: Controlled stretch.
+    sets:
+    - target: 12
+      rpe:
+      - 7
+      - 8
+    - target: 12
+      rpe:
+      - 7
+      - 8
+  - name: Bicep Curl (Dumbbell)
+    role: accessory
+    intent: DB or hammer curl.
+    sets:
+    - target: 10
+      rpe:
+      - 7
+      - 8
+    - target: 10
+      rpe:
+      - 7
+      - 8
+- week: 3
+  day: 5
+  global_week: 14
+  planned_date: '2027-03-20'
+  name: W14 Sat Mar 20 - SBD / RDL
+  intent: Target the stated RPE; kg are starts, not limits. Follow listed order.
+  priority: required
+  exercises:
+  - name: Squat (Low Bar)
+    role: secondary
+    intent: Intermediate stance, heels, low bar. Legal depth; hips and chest together.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150
+      load_percent: 75.9
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150
+      load_percent: 75.9
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 150
+      load_percent: 75.9
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+  - name: Bench Press (Barbell)
+    role: secondary
+    intent: Competition pause; full comfortable left extension before Start and at finish. Consistent rack landmark; wait
+      for Press and Rack.
+    sets:
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 120
+      load_percent: 81.4
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 120
+      load_percent: 81.4
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 4
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 120
+      load_percent: 81.4
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+  - name: Sumo Deadlift (Barbell)
+    role: primary
+    intent: Turn toes out enough to open knees; grip firmly, elbows straight, resist upper-back pressure. Reset each rep.
+      Top then backoffs from actual top kg, nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 2
+      rpe:
+      - 8.5
+      - 9.0
+      target_weight_kg: 212.5
+      load_percent: 92
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 175.0
+      load_percent: 82.5
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 175.0
+      load_percent: 82.5
+      load_percent_of: actual top double
+  - name: Romanian Deadlift (Barbell)
+    role: accessory
+    intent: Immediately after sumo, same platform. Controlled hinge, no grip test.
+    sets:
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 145
+      load_percent: 63.0
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 145
+      load_percent: 63.0
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+- week: 4
+  day: 1
+  global_week: 15
+  planned_date: '2027-03-22'
+  name: W15 Mon Mar 22 - Pause squat + primary bench
+  intent: Back Alley. Competition commands, consistent left lockout. Primary bench moves here; three-count bench moves to
+    Wednesday.
+  priority: required
+  exercises:
+  - name: Squat (Paused)
+    role: secondary
+    intent: Same stance; two counts at legal depth, stay braced.
+    sets:
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 135
+      load_percent: 68.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 135
+      load_percent: 68.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 135
+      load_percent: 68.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 135
+      load_percent: 68.4
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+  - name: Bench Press (Barbell)
+    role: primary
+    intent: Competition pause; full comfortable left extension before Start and at finish. Consistent rack landmark; wait
+      for Press and Rack. Top then backoffs from actual top kg, nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 2
+      rpe:
+      - 8
+      - 8.5
+      target_weight_kg: 135.0
+      load_percent: 91
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110.0
+      load_percent: 81
+      load_percent_of: actual top double
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110.0
+      load_percent: 81
+      load_percent_of: actual top double
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 110.0
+      load_percent: 81
+      load_percent_of: actual top double
+  - name: Pull-Up (Weighted)
+    role: accessory
+    intent: Added kg only. Dead hang to clear chin; keep ROM.
+    sets:
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 22.5
+    - target: 4
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 22.5
+  - name: Cable Crunch
+    role: accessory
+    intent: Cable or optional oblique variation. Back Alley only; calibrate local stack. Flexible, no makeup.
+    sets:
+    - target: 12
+      rpe:
+      - 6
+      - 7
+    - target: 12
+      rpe:
+      - 6
+      - 7
+- week: 4
+  day: 2
+  global_week: 15
+  planned_date: '2027-03-23'
+  name: W15 Tue Mar 23 - Primary sumo + RDL
+  intent: Back Alley. Pull first and stay on platform. Keep RDL within target; no grinding before Thursday.
+  priority: required
+  exercises:
+  - name: Sumo Deadlift (Barbell)
+    role: primary
+    intent: Turn toes out enough to open knees; grip firmly, elbows straight, resist upper-back pressure. Reset each rep.
+      Top then backoffs from actual top kg, nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 2
+      rpe:
+      - 8
+      - 8.5
+      target_weight_kg: 207.5
+      load_percent: 90
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 170.0
+      load_percent: 82.5
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 170.0
+      load_percent: 82.5
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 170.0
+      load_percent: 82.5
+      load_percent_of: actual top double
+  - name: Romanian Deadlift (Barbell)
+    role: accessory
+    intent: Immediately after sumo, same platform. Controlled hinge, no grip test.
+    sets:
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 137.5
+      load_percent: 59.8
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+    - target: 6
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 137.5
+      load_percent: 59.8
+      load_percent_of: DL reference 230 kg
+      reference_kg: 230
+  - name: Seated Row (Cable)
+    role: accessory
+    intent: Same station only. Progress controlled reps.
+    sets:
+    - target: 10
+      rpe:
+      - 6
+      - 7
+    - target: 10
+      rpe:
+      - 6
+      - 7
+  - name: Lateral Raise (Cable)
+    role: accessory
+    intent: Strict cable raises. Back Alley only; calibrate local stack. Flexible, no makeup.
+    sets:
+    - target: 15
+      rpe:
+      - 6
+      - 7
+    - target: 15
+      rpe:
+      - 6
+      - 7
+- week: 4
+  day: 3
+  global_week: 15
+  planned_date: '2027-03-24'
+  name: W15 Wed Mar 24 - Three-count bench + incline
+  intent: "Back Alley. Keep bench at 6\u20137. Trim incline first if elbows or Thursday setup would suffer. Curl optional."
+  priority: required
+  exercises:
+  - name: Bench Press (Paused)
+    role: secondary
+    intent: Three still counts on chest. Full comfortable extension before descent.
+    sets:
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 107.5
+      load_percent: 72.9
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 107.5
+      load_percent: 72.9
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 107.5
+      load_percent: 72.9
+      load_percent_of: BP reference 147.5 kg
+      reference_kg: 147.5
+  - name: Incline Bench Press (Dumbbell)
+    role: primary
+    intent: Primary incline, kg per hand. Use available DB step.
+    sets:
+    - target: 5
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 45
+    - target: 5
+      rpe:
+      - 6.5
+      - 7.5
+      target_weight_kg: 45
+  - name: Bicep Curl (Dumbbell)
+    role: accessory
+    intent: DB or hammer curl.
+    sets:
+    - target: 10
+      rpe:
+      - 6
+      - 7
+    - target: 10
+      rpe:
+      - 6
+      - 7
+- week: 4
+  day: 4
+  global_week: 15
+  planned_date: '2027-03-25'
+  name: W15 Thu Mar 25 - Final Toronto SBD
+  intent: Back Alley instead of condo. Primary squat then command bench and controlled paused pulls. No second heavy pull.
+    Rest Friday, fly Saturday.
+  priority: required
+  exercises:
+  - name: Squat (Low Bar)
+    role: primary
+    intent: Intermediate stance, heels, low bar. Legal depth; hips and chest together. Top then backoffs from actual top kg,
+      nearest 2.5; adjust both ways to effort.
+    sets:
+    - target: 2
+      rpe:
+      - 8
+      - 8.5
+      target_weight_kg: 177.5
+      load_percent: 90
+      load_percent_of: SQ reference 197.5 kg
+      reference_kg: 197.5
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 147.5
+      load_percent: 83
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 147.5
+      load_percent: 83
+      load_percent_of: actual top double
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 147.5
+      load_percent: 83
+      load_percent_of: actual top double
+  - name: Bench Press (Barbell)
+    role: secondary
+    intent: Competition pause; full comfortable left extension before Start and at finish. Consistent rack landmark; wait
+      for Press and Rack.
+    sets:
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      reference_kg: 147.5
+      load_percent: 76.3
+      load_percent_of: BP reference 147.5 kg
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      reference_kg: 147.5
+      load_percent: 76.3
+      load_percent_of: BP reference 147.5 kg
+    - target: 5
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 112.5
+      reference_kg: 147.5
+      load_percent: 76.3
+      load_percent_of: BP reference 147.5 kg
+  - name: Sumo Deadlift (Paused)
+    role: secondary
+    intent: Same sumo setup; pause just clear of floor without losing upper-back tension.
+    sets:
+    - target: 3
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 160
+      reference_kg: 230
+      load_percent: 69.6
+      load_percent_of: DL reference 230 kg
+    - target: 3
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 160
+      reference_kg: 230
+      load_percent: 69.6
+      load_percent_of: DL reference 230 kg
+    - target: 3
+      rpe:
+      - 6
+      - 7
+      target_weight_kg: 160
+      reference_kg: 230
+      load_percent: 69.6
+      load_percent_of: DL reference 230 kg
