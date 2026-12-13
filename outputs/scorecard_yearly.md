@@ -13,21 +13,21 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 147 | 165 | ↓ 18 |
-| Total sets | 423 | 637 | ↓ 214 |
+| Sessions | 148 | 165 | ↓ 17 |
+| Total sets | 426 | 637 | ↓ 211 |
 | Avg sets/session | 2.88 | 3.86 | ↓ 0.98 |
 | Avg RPE | 7.26 | 7.66 | ↓ 0.40 |
-| Avg load | 140.4kg | 130.4kg | ↑ 10kg |
-| Tonnage | 220587.5kg | 310632kg | ↓ 90044.5kg |
-| Avg tonnage/session | 1500.6kg | 1882.6kg | ↓ 382kg |
+| Avg load | 140.7kg | 130.4kg | ↑ 10.3kg |
+| Tonnage | 221125kg | 310632kg | ↓ 89507kg |
+| Avg tonnage/session | 1494.1kg | 1882.6kg | ↓ 388.5kg |
 | Estimated stress | 86722 | 85231 | ↑ 1491 |
 | Real stress | 100991 | 175452 | ↓ 74461 |
-| Avg est stress/session | 590 | 516 | ↑ 73 |
-| Avg real stress/session | 687 | 1063 | ↓ 376 |
+| Avg est stress/session | 586 | 516 | ↑ 70 |
+| Avg real stress/session | 682 | 1063 | ↓ 381 |
 
-- Top single: 180kg x 1 @ 10
+- Top single: 187.5kg x 1 @ -
 - Previous top single: 172.5kg x 1 @ 10
-- Top single delta: ↑ 7.5kg (only meaningful when the variation is comparable)
+- Top single delta: ↑ 15kg (only meaningful when the variation is comparable)
 - Top work set: 170kg x 3 @ 9
 - Previous top work set: 155kg x 2 @ 8.50
 - Top work-set delta: n/a (only meaningful when the rep scheme is comparable)
@@ -36,17 +36,17 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 198 | 213 | ↓ 15 |
-| Total sets | 573 | 825 | ↓ 252 |
+| Sessions | 199 | 213 | ↓ 14 |
+| Total sets | 575 | 825 | ↓ 250 |
 | Avg sets/session | 2.89 | 3.87 | ↓ 0.98 |
 | Avg RPE | 7.72 | 8.26 | ↓ 0.54 |
-| Avg load | 98.8kg | 94.6kg | ↑ 4.2kg |
-| Tonnage | 227696kg | 350252.5kg | ↓ 122556.5kg |
-| Avg tonnage/session | 1150kg | 1644.4kg | ↓ 494.4kg |
+| Avg load | 98.9kg | 94.6kg | ↑ 4.3kg |
+| Tonnage | 227963.5kg | 350252.5kg | ↓ 122289kg |
+| Avg tonnage/session | 1145.5kg | 1644.4kg | ↓ 498.9kg |
 | Estimated stress | 82362 | 85325 | ↓ 2964 |
 | Real stress | 118099 | 183652 | ↓ 65553 |
-| Avg est stress/session | 416 | 401 | ↑ 15 |
-| Avg real stress/session | 596 | 862 | ↓ 266 |
+| Avg est stress/session | 414 | 401 | ↑ 13 |
+| Avg real stress/session | 594 | 862 | ↓ 269 |
 
 - Top single: 142.5kg x 1 @ 9.50
 - Previous top single: 132.5kg x 1 @ 10
@@ -59,21 +59,21 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 111 | 162 | ↓ 51 |
-| Total sets | 365 | 610 | ↓ 245 |
+| Sessions | 112 | 162 | ↓ 50 |
+| Total sets | 368 | 610 | ↓ 242 |
 | Avg sets/session | 3.29 | 3.77 | ↓ 0.48 |
 | Avg RPE | 7.43 | 7.56 | ↓ 0.13 |
-| Avg load | 162.2kg | 145.1kg | ↑ 17.1kg |
-| Tonnage | 199457kg | 369142.5kg | ↓ 169685.5kg |
-| Avg tonnage/session | 1796.9kg | 2278.7kg | ↓ 481.8kg |
+| Avg load | 162.4kg | 145.1kg | ↑ 17.3kg |
+| Tonnage | 200042kg | 369142.5kg | ↓ 169100.5kg |
+| Avg tonnage/session | 1786.1kg | 2278.7kg | ↓ 492.6kg |
 | Estimated stress | 86405 | 77436 | ↑ 8969 |
 | Real stress | 102934 | 138049 | ↓ 35116 |
-| Avg est stress/session | 778 | 478 | ↑ 300 |
-| Avg real stress/session | 927 | 852 | ↑ 75 |
+| Avg est stress/session | 772 | 478 | ↑ 294 |
+| Avg real stress/session | 919 | 852 | ↑ 67 |
 
-- Top single: 195kg x 1 @ 9.50
+- Top single: 210kg x 1 @ -
 - Previous top single: 200kg x 1 @ -
-- Top single delta: ↓ 5kg (only meaningful when the variation is comparable)
+- Top single delta: ↑ 10kg (only meaningful when the variation is comparable)
 - Top work set: 185kg x 2 @ 8.50
 - Previous top work set: 180kg x 2 @ 9.50
 - Top work-set delta: ↑ 5kg (only meaningful when the rep scheme is comparable)
@@ -107,10 +107,10 @@ Comparison baseline: 2024
 | Avg load | 130.4kg | 114.3kg | ↑ 16.1kg |
 | Tonnage | 310632kg | 6235kg | ↑ 304397kg |
 | Avg tonnage/session | 1882.6kg | 3117.5kg | ↓ 1234.9kg |
-| Estimated stress | 85231 | 3429 | ↑ 81802 |
-| Real stress | 175452 | 3418 | ↑ 172034 |
-| Avg est stress/session | 516 | 1714 | ↓ 1198 |
-| Avg real stress/session | 1063 | 1709 | ↓ 646 |
+| Estimated stress | 85231 | 3320 | ↑ 81911 |
+| Real stress | 175452 | 3320 | ↑ 172132 |
+| Avg est stress/session | 516 | 1660 | ↓ 1143 |
+| Avg real stress/session | 1063 | 1660 | ↓ 597 |
 
 - Top single: 172.5kg x 1 @ 10
 - Previous top single: 130kg x 1 @ 6
@@ -153,10 +153,10 @@ Comparison baseline: 2024
 | Avg load | 145.1kg | 116.4kg | ↑ 28.7kg |
 | Tonnage | 369142.5kg | 4095kg | ↑ 365047.5kg |
 | Avg tonnage/session | 2278.7kg | 2047.5kg | ↑ 231.2kg |
-| Estimated stress | 77436 | 348 | ↑ 77088 |
-| Real stress | 138049 | 286 | ↑ 137764 |
-| Avg est stress/session | 478 | 174 | ↑ 304 |
-| Avg real stress/session | 852 | 143 | ↑ 709 |
+| Estimated stress | 77436 | 316 | ↑ 77120 |
+| Real stress | 138049 | 259 | ↑ 137790 |
+| Avg est stress/session | 478 | 158 | ↑ 320 |
+| Avg real stress/session | 852 | 130 | ↑ 723 |
 
 - Top single: 200kg x 1 @ -
 - Previous top single: -
@@ -192,10 +192,10 @@ Comparison baseline: 2024
 | Avg load | 114.3kg | - | n/a |
 | Tonnage | 6235kg | - | n/a |
 | Avg tonnage/session | 3117.5kg | - | n/a |
-| Estimated stress | 3429 | - | n/a |
-| Real stress | 3418 | - | n/a |
-| Avg est stress/session | 1714 | - | n/a |
-| Avg real stress/session | 1709 | - | n/a |
+| Estimated stress | 3320 | - | n/a |
+| Real stress | 3320 | - | n/a |
+| Avg est stress/session | 1660 | - | n/a |
+| Avg real stress/session | 1660 | - | n/a |
 
 - Top single: 130kg x 1 @ 6
 - Top work set: 135kg x 4 @ 8
@@ -230,10 +230,10 @@ Comparison baseline: 2024
 | Avg load | 116.4kg | - | n/a |
 | Tonnage | 4095kg | - | n/a |
 | Avg tonnage/session | 2047.5kg | - | n/a |
-| Estimated stress | 348 | - | n/a |
-| Real stress | 286 | - | n/a |
-| Avg est stress/session | 174 | - | n/a |
-| Avg real stress/session | 143 | - | n/a |
+| Estimated stress | 316 | - | n/a |
+| Real stress | 259 | - | n/a |
+| Avg est stress/session | 158 | - | n/a |
+| Avg real stress/session | 130 | - | n/a |
 
 - Top single: -
 - Top work set: 125kg x 3 @ 7

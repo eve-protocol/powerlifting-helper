@@ -3,6 +3,32 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-12
+
+### Health / Recovery
+
+- Total kcal burned: 230
+
+**Week 8 · Day 4**
+Finished: 2026-12-12 19:45:22
+
+### Squat (Low Bar)
+
+  Set 1: 170.0kg x 1 [est_stress=-, real_stress=-]
+  Set 2: 180.0kg x 1 [est_stress=-, real_stress=-]
+  Set 3: 187.5kg x 1 [est_stress=-, real_stress=-]
+
+### Bench Press (Barbell)
+
+  Set 1: 130.0kg x 1 [est_stress=-, real_stress=-]
+  Set 2: 137.5kg x 1 [est_stress=-, real_stress=-]
+
+### Sumo Deadlift (Barbell)
+
+  Set 1: 180.0kg x 1 [est_stress=-, real_stress=-]
+  Set 2: 195.0kg x 1 [est_stress=-, real_stress=-]
+  Set 3: 210.0kg x 1 [est_stress=-, real_stress=-]
+
 ## 2026-12-09
 
 ### Health / Recovery
@@ -18782,10 +18808,10 @@ Finished: 2024-12-30 20:27:33
 
 ### Deadlift (Paused)
 
-  Set 1: 125.0kg x 3 @ RPE 7 [target RPE: 6] [est_stress=95, real_stress=117]
-  Set 2: 120.0kg x 3 @ RPE 6 [target RPE: 6] [est_stress=84, real_stress=84]
-  Set 3: 120.0kg x 3 @ RPE 6 [target RPE: 6] [est_stress=84, real_stress=84]
-  Set 4: 120.0kg x 3 [target RPE: 6] [est_stress=84, real_stress=-]
+  Set 1: 125.0kg x 3 @ RPE 7 [target RPE: 6] [est_stress=86, real_stress=106]
+  Set 2: 120.0kg x 3 @ RPE 6 [target RPE: 6] [est_stress=76, real_stress=76]
+  Set 3: 120.0kg x 3 @ RPE 6 [target RPE: 6] [est_stress=76, real_stress=76]
+  Set 4: 120.0kg x 3 [target RPE: 6] [est_stress=76, real_stress=-]
 
 ### Larsen Press (Barbell)
 
@@ -18880,10 +18906,10 @@ Finished: 2024-12-28 00:49:30
 
 ### Squat (Low Bar)
 
-  Set 1: 135.0kg x 4 @ RPE 8 [target RPE: 7] [est_stress=243, real_stress=304]
-  Set 2: 127.5kg x 6 @ RPE 8 [target RPE: 8] [est_stress=384, real_stress=384]
-  Set 3: 127.5kg x 6 @ RPE 8 [target RPE: 8] [est_stress=384, real_stress=384]
-  Set 4: 127.5kg x 6 [target RPE: 8] [est_stress=384, real_stress=-]
+  Set 1: 135.0kg x 4 @ RPE 8 [target RPE: 7] [est_stress=224, real_stress=280]
+  Set 2: 127.5kg x 6 @ RPE 8 [target RPE: 8] [est_stress=354, real_stress=354]
+  Set 3: 127.5kg x 6 @ RPE 8 [target RPE: 8] [est_stress=354, real_stress=354]
+  Set 4: 127.5kg x 6 [target RPE: 8] [est_stress=354, real_stress=-]
 
 ### Lunge (Barbell)
 
@@ -18899,9 +18925,9 @@ Finished: 2024-12-28 00:49:30
 
 ### High Bar Squat (Barbell)
 
-  Set 1: 80.0kg x 6 @ RPE 8 [est_stress=-, real_stress=95]
-  Set 2: 70.0kg x 6 @ RPE 6 [est_stress=-, real_stress=41]
-  Set 3: 70.0kg x 6 @ RPE 6.5 [est_stress=-, real_stress=46]
+  Set 1: 80.0kg x 6 @ RPE 8 [est_stress=-, real_stress=87]
+  Set 2: 70.0kg x 6 @ RPE 6 [est_stress=-, real_stress=38]
+  Set 3: 70.0kg x 6 @ RPE 6.5 [est_stress=-, real_stress=42]
 
 ### Cable Crunch
 
