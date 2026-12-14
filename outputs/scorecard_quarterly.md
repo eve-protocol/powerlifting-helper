@@ -13,17 +13,17 @@ Comparison baseline: 2026-Q3
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 31 | 39 | ↓ 8 |
-| Total sets | 83 | 96 | ↓ 13 |
-| Avg sets/session | 2.68 | 2.46 | ↑ 0.22 |
-| Avg RPE | 6.96 | 7.14 | ↓ 0.18 |
-| Avg load | 142.6kg | 141.6kg | ↑ 1kg |
-| Tonnage | 41965kg | 53520kg | ↓ 11555kg |
-| Avg tonnage/session | 1353.7kg | 1372.3kg | ↓ 18.6kg |
-| Estimated stress | 17762 | 25739 | ↓ 7976 |
-| Real stress | 16756 | 23798 | ↓ 7042 |
+| Sessions | 32 | 39 | ↓ 7 |
+| Total sets | 86 | 96 | ↓ 10 |
+| Avg sets/session | 2.69 | 2.46 | ↑ 0.23 |
+| Avg RPE | 6.95 | 7.14 | ↓ 0.19 |
+| Avg load | 142.2kg | 141.6kg | ↑ 0.6kg |
+| Tonnage | 43545kg | 53520kg | ↓ 9975kg |
+| Avg tonnage/session | 1360.8kg | 1372.3kg | ↓ 11.5kg |
+| Estimated stress | 18328 | 25739 | ↓ 7411 |
+| Real stress | 16938 | 23798 | ↓ 6860 |
 | Avg est stress/session | 573 | 660 | ↓ 87 |
-| Avg real stress/session | 540 | 610 | ↓ 70 |
+| Avg real stress/session | 529 | 610 | ↓ 81 |
 
 - Top single: 187.5kg x 1 @ -
 - Previous top single: 172.5kg x 1 @ 9
@@ -36,17 +36,17 @@ Comparison baseline: 2026-Q3
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 41 | 52 | ↓ 11 |
-| Total sets | 118 | 134 | ↓ 16 |
+| Sessions | 42 | 52 | ↓ 10 |
+| Total sets | 121 | 134 | ↓ 13 |
 | Avg sets/session | 2.88 | 2.58 | ↑ 0.30 |
-| Avg RPE | 7.25 | 7.53 | ↓ 0.28 |
+| Avg RPE | 7.23 | 7.53 | ↓ 0.30 |
 | Avg load | 102.3kg | 98.9kg | ↑ 3.4kg |
-| Tonnage | 48498kg | 53262.5kg | ↓ 4764.5kg |
-| Avg tonnage/session | 1182.9kg | 1024.3kg | ↑ 158.6kg |
-| Estimated stress | 20425 | 23977 | ↓ 3552 |
-| Real stress | 22554 | 26539 | ↓ 3985 |
-| Avg est stress/session | 498 | 461 | ↑ 37 |
-| Avg real stress/session | 550 | 510 | ↑ 40 |
+| Tonnage | 50073kg | 53262.5kg | ↓ 3189.5kg |
+| Avg tonnage/session | 1192.2kg | 1024.3kg | ↑ 167.9kg |
+| Estimated stress | 21044 | 23977 | ↓ 2933 |
+| Real stress | 23196 | 26539 | ↓ 3344 |
+| Avg est stress/session | 501 | 461 | ↑ 40 |
+| Avg real stress/session | 552 | 510 | ↑ 42 |
 
 - Top single: 142.5kg x 1 @ 9.50
 - Previous top single: 137.5kg x 1 @ 9.50
@@ -82,15 +82,15 @@ Comparison baseline: 2026-Q3
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Days with data | 74 | 92 | ↓ 18 |
-| Avg steps/day | 9964 | 12217 | ↓ 2253 |
-| Avg distance/day | 8.21km | 10.23km | ↓ 2.02km |
+| Days with data | 75 | 92 | ↓ 17 |
+| Avg steps/day | 10053 | 12217 | ↓ 2164 |
+| Avg distance/day | 8.28km | 10.23km | ↓ 1.95km |
 | Avg kcal/day | 2575 | 2688 | ↓ 113 |
-| Avg bodyweight | 79.9kg | 77.6kg | ↑ 2.3kg |
+| Avg bodyweight | 80kg | 77.6kg | ↑ 2.3kg |
 | Avg resting HR | 46bpm | 42.7bpm | ↑ 3.3bpm |
-| Avg sleep | 6.77h | 6.93h | ↓ 0.16h |
+| Avg sleep | 6.75h | 6.93h | ↓ 0.18h |
 
-- Latest health date in period: 2026-12-13
+- Latest health date in period: 2026-12-14
 
 ## 2026-Q3
 

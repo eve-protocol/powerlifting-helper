@@ -8854,43 +8854,53 @@ Comparison baseline: December 2026 Competition - Ren v1 / Week 1
 
 ## December 2026 Competition - Ren v1 / Week 1
 
+Comparison baseline: April 590 - 1 Calibration / Week 1
+
 ### Squat family
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 3 | - | n/a |
-| Total sets | 5 | - | n/a |
-| Avg sets/session | 1.67 | - | n/a |
-| Avg RPE | 7.38 | - | n/a |
-| Avg load | 132kg | - | n/a |
-| Tonnage | 3610kg | - | n/a |
-| Avg tonnage/session | 1203.3kg | - | n/a |
-| Estimated stress | 988 | - | n/a |
-| Real stress | 1881 | - | n/a |
-| Avg est stress/session | 329 | - | n/a |
-| Avg real stress/session | 627 | - | n/a |
+| Sessions | 3 | 1 | ↑ 2 |
+| Total sets | 5 | 3 | ↑ 2 |
+| Avg sets/session | 1.67 | 3 | ↓ 1.33 |
+| Avg RPE | 7.38 | 6 | ↑ 1.38 |
+| Avg load | 132kg | 131.7kg | ↑ 0.3kg |
+| Tonnage | 3610kg | 1580kg | ↑ 2030kg |
+| Avg tonnage/session | 1203.3kg | 1580kg | ↓ 376.7kg |
+| Estimated stress | 988 | 565 | ↑ 423 |
+| Real stress | 1881 | 182 | ↑ 1699 |
+| Avg est stress/session | 329 | 565 | ↓ 236 |
+| Avg real stress/session | 627 | 182 | ↑ 445 |
 
 - Top single: -
+- Previous top single: -
+- Top single delta: n/a (only meaningful when the variation is comparable)
 - Top work set: 150kg x 9 @ 9.50
+- Previous top work set: 135kg x 4 @ 6
+- Top work-set delta: n/a (only meaningful when the rep scheme is comparable)
 
 ### Bench family
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 4 | - | n/a |
-| Total sets | 10 | - | n/a |
-| Avg sets/session | 2.50 | - | n/a |
-| Avg RPE | 6.67 | - | n/a |
-| Avg load | 96.5kg | - | n/a |
-| Tonnage | 5630.5kg | - | n/a |
-| Avg tonnage/session | 1407.6kg | - | n/a |
-| Estimated stress | 1805 | - | n/a |
-| Real stress | 2481 | - | n/a |
-| Avg est stress/session | 451 | - | n/a |
-| Avg real stress/session | 620 | - | n/a |
+| Sessions | 4 | 1 | ↑ 3 |
+| Total sets | 10 | 3 | ↑ 7 |
+| Avg sets/session | 2.50 | 3 | ↓ 0.50 |
+| Avg RPE | 6.67 | 6.67 | → 0 |
+| Avg load | 96.5kg | 105kg | ↓ 8.5kg |
+| Tonnage | 5630.5kg | 1575kg | ↑ 4055.5kg |
+| Avg tonnage/session | 1407.6kg | 1575kg | ↓ 167.4kg |
+| Estimated stress | 1805 | 620 | ↑ 1185 |
+| Real stress | 2481 | 641 | ↑ 1840 |
+| Avg est stress/session | 451 | 620 | ↓ 169 |
+| Avg real stress/session | 620 | 641 | ↓ 21 |
 
 - Top single: -
+- Previous top single: -
+- Top single delta: n/a (only meaningful when the variation is comparable)
 - Top work set: 117.5kg x 3 @ 6
+- Previous top work set: 105kg x 5 @ 6.50
+- Top work-set delta: n/a (only meaningful when the rep scheme is comparable)
 
 ### Deadlift family
 
@@ -8915,12 +8925,66 @@ Comparison baseline: December 2026 Competition - Ren v1 / Week 1
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Days with data | 6 | - | n/a |
+| Days with data | 6 | 1 | ↑ 5 |
 | Avg steps/day | 10000 | - | n/a |
 | Avg distance/day | 8.17km | - | n/a |
-| Avg kcal/day | 2690 | - | n/a |
+| Avg kcal/day | 2690 | 230 | ↑ 2460 |
 | Avg bodyweight | 79.1kg | - | n/a |
 | Avg resting HR | 44.8bpm | - | n/a |
 | Avg sleep | 5.81h | - | n/a |
 
 - Latest health date in period: 2026-10-24
+
+## April 590 - 1 Calibration / Week 1
+
+### Squat family
+
+| Metric | Current | Previous | Delta |
+|---|---:|---:|---:|
+| Sessions | 1 | - | n/a |
+| Total sets | 3 | - | n/a |
+| Avg sets/session | 3 | - | n/a |
+| Avg RPE | 6 | - | n/a |
+| Avg load | 131.7kg | - | n/a |
+| Tonnage | 1580kg | - | n/a |
+| Avg tonnage/session | 1580kg | - | n/a |
+| Estimated stress | 565 | - | n/a |
+| Real stress | 182 | - | n/a |
+| Avg est stress/session | 565 | - | n/a |
+| Avg real stress/session | 182 | - | n/a |
+
+- Top single: -
+- Top work set: 135kg x 4 @ 6
+
+### Bench family
+
+| Metric | Current | Previous | Delta |
+|---|---:|---:|---:|
+| Sessions | 1 | - | n/a |
+| Total sets | 3 | - | n/a |
+| Avg sets/session | 3 | - | n/a |
+| Avg RPE | 6.67 | - | n/a |
+| Avg load | 105kg | - | n/a |
+| Tonnage | 1575kg | - | n/a |
+| Avg tonnage/session | 1575kg | - | n/a |
+| Estimated stress | 620 | - | n/a |
+| Real stress | 641 | - | n/a |
+| Avg est stress/session | 620 | - | n/a |
+| Avg real stress/session | 641 | - | n/a |
+
+- Top single: -
+- Top work set: 105kg x 5 @ 6.50
+
+### Health / Recovery
+
+| Metric | Current | Previous | Delta |
+|---|---:|---:|---:|
+| Days with data | 1 | - | n/a |
+| Avg steps/day | - | - | n/a |
+| Avg distance/day | -km | - | n/a |
+| Avg kcal/day | 230 | - | n/a |
+| Avg bodyweight | -kg | - | n/a |
+| Avg resting HR | -bpm | - | n/a |
+| Avg sleep | -h | - | n/a |
+
+- Latest health date in period: 2026-12-14
