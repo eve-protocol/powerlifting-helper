@@ -3,6 +3,39 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-15
+
+### Health / Recovery
+
+- Steps: 8
+- Distance: 0.01 km
+- Total kcal burned: 230
+
+**Week 1 · Day 2**
+Finished: 2026-12-15 15:12:44
+
+### Sumo Deadlift (Paused)
+
+  Set 1: 165.0kg x 3 @ RPE 6 [target RPE: 6-7] [est_stress=222, real_stress=199]
+  Set 2: 170.0kg x 3 @ RPE 7 [target RPE: 6-7] [est_stress=242, real_stress=267]
+  Set 3: 170.0kg x 3 @ RPE 6.5 [target RPE: 6-7] [est_stress=242, real_stress=242]
+
+### Incline Bench Press (Dumbbell)
+
+  Set 1: 45.0kg x 6 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=22, real_stress=20]
+  Set 2: 45.0kg x 6 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=22, real_stress=20]
+
+### Seated Row (Cable)
+
+  Set 1: 57.5kg x 10 @ RPE 6 [target RPE: 6.5-7.5]
+  Set 2: 63.5kg x 10 @ RPE 8.5 [target RPE: 6.5-7.5]
+  Set 3: 61.0kg x 10 @ RPE 7.5 [target RPE: 6.5-7.5]
+
+### Lateral Raise (Cable)
+
+  Set 1: 14.0kg x 15 @ RPE 9.5 [target RPE: 6-7]
+  Set 2: 14.0kg x 12 @ RPE 7 [target: 15 reps, target RPE: 6-7]
+
 ## 2026-12-14
 
 ### Health / Recovery
