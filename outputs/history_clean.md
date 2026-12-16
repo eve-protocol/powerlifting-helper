@@ -3,6 +3,33 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-16
+
+### Health / Recovery
+
+- Total kcal burned: 213
+
+**Week 1 · Day 3**
+Finished: 2026-12-16 15:53:47
+
+### Squat (Low Bar)
+
+  Set 1: 155.0kg x 3 @ RPE 7 [target RPE: 6-6.5] [est_stress=218, real_stress=254]
+  Set 2: 140.0kg x 6 [target RPE: 6-7] [est_stress=340, real_stress=-]
+  Set 3: 145.0kg x 6 @ RPE 6.5 [target RPE: 6-7] [est_stress=377, real_stress=377]
+
+### Bench Press (Barbell)
+
+  Set 1: 120.0kg x 3 @ RPE 6.5 [target RPE: 6-6.5] [est_stress=176, real_stress=185]
+  Set 2: 107.5kg x 6 [target RPE: 6-7] [est_stress=266, real_stress=-]
+  Set 3: 112.5kg x 6 @ RPE 7 [target RPE: 6-7] [est_stress=305, real_stress=337]
+  Set 4: 112.5kg x 6 @ RPE 7.5 [target RPE: 6-7] [est_stress=305, real_stress=379]
+
+### Pull-Up (Weighted)
+
+  Set 1: 25.0kg x 4 @ RPE 7.5 [target RPE: 6.5-7.5]
+  Set 2: 25.0kg x 4 @ RPE 7.5 [target RPE: 6.5-7.5]
+
 ## 2026-12-15
 
 ### Health / Recovery
