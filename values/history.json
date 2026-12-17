@@ -265760,6 +265760,718 @@
         "type": 1,
         "name": "April 590 - 1 Calibration"
       }
+    ],
+    "2026-12-17": [
+      {
+        "program_id": "user-068f8880-c7e4-4a89-ac3a-cc3e29820210",
+        "id": "3VIoHdpIylpGFuPq",
+        "user_id": "l8XHYRXwevhoJf4XffuZyECxgMP2",
+        "finished_at": "2026-12-17 15:58:28",
+        "day": 3,
+        "week": 0,
+        "workout": "{}",
+        "records": [
+          {
+            "id": "0c1bd718-215d-45fe-9544-a742c9716f7a",
+            "name": "Hip Thrust (Machine)",
+            "sets": [
+              {
+                "id": "08c83a6e-d022-43e0-9ae1-3709b97c19f9",
+                "from": "app",
+                "value": "154",
+                "amount": "10",
+                "custom": false,
+                "source": "user created",
+                "target": 10,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 0,
+                "previous_rpe": 6,
+                "archived_reps": 10,
+                "previous_reps": 10,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 339.5118804,
+                "previous_target": 10,
+                "previous_weight": 339.5118804,
+                "support_distance": false,
+                "previous_intensity": [
+                  6,
+                  6.5
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796674560764,
+                "previous_target_type": "reps",
+                "previous_program_week": 7,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 10,
+                "auto_progression_asked_weight": 156.5
+              },
+              {
+                "id": "78591a46-eb2e-4570-a6ea-9aabcc04f5ab",
+                "from": "app",
+                "value": "154",
+                "amount": "10",
+                "custom": false,
+                "source": "user created",
+                "target": 10,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 0,
+                "previous_rpe": 6.5,
+                "archived_reps": 10,
+                "previous_reps": 10,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 360.01487058000004,
+                "previous_target": 10,
+                "previous_weight": 339.5118804,
+                "support_distance": false,
+                "previous_intensity": [
+                  6,
+                  6.5
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796674560764,
+                "previous_target_type": "reps",
+                "previous_program_week": 7,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 10,
+                "auto_progression_asked_weight": 156.5
+              },
+              {
+                "id": "78591a46-eb2e-4570-a6ea-9aabcc04f5ab",
+                "value": "163.3",
+                "amount": "10",
+                "custom": false,
+                "source": "user",
+                "target": 10,
+                "skipped": false,
+                "maxValue": {
+                  "MaxVolume": 3800.77,
+                  "TopWeight": 380.08,
+                  "Estimated1RM": 506.77
+                },
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 6,
+                "archived_reps": 10,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 380.07693624,
+                "previous_target": 10,
+                "support_distance": false,
+                "previous_intensity": [
+                  6,
+                  6.5
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796674560764,
+                "previous_target_type": "reps",
+                "previous_program_week": 7,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 10,
+                "auto_progression_asked_weight": 156.5
+              }
+            ],
+            "type": "Barbell",
+            "uniq": "9c16e7fe-89ac-44e4-8328-2409be5a7b70",
+            "video": "",
+            "custom": false,
+            "source": "coach",
+            "muscles": [],
+            "create_from": "web",
+            "target_type": "reps",
+            "weight_unit": "kg",
+            "alternatives": [],
+            "muscles_list": [
+              {
+                "muscle": "Glutes",
+                "percent": "100%"
+              },
+              {
+                "muscle": "Hamstrings",
+                "percent": "50%"
+              },
+              {
+                "muscle": "Lower Back",
+                "percent": "50%"
+              },
+              {
+                "muscle": "Abs",
+                "percent": "50%"
+              }
+            ],
+            "support_distance": false
+          },
+          {
+            "id": "318f8397-1b2d-4455-a973-0e2ad58064f9",
+            "name": "Leg Extension",
+            "sets": [
+              {
+                "id": "fbce8fc5-aeff-4bb4-8397-ef87eeba92ef",
+                "from": "app",
+                "value": "105",
+                "amount": "12",
+                "custom": false,
+                "source": "user created",
+                "target": 12,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 7,
+                "previous_rpe": 6,
+                "archived_reps": 12,
+                "previous_reps": 12,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 231.485373,
+                "previous_target": 12,
+                "previous_weight": 214.9507035,
+                "support_distance": false,
+                "previous_intensity": [
+                  6,
+                  6.5
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796674560764,
+                "previous_target_type": "reps",
+                "previous_program_week": 7,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 12,
+                "auto_progression_asked_weight": 100
+              },
+              {
+                "id": "2159b6f6-571f-44d7-a33b-8a8b04a6a569",
+                "from": "app",
+                "value": "105",
+                "amount": "12",
+                "custom": false,
+                "source": "user created",
+                "target": 12,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "setStatus": "drop",
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 7,
+                "previous_rpe": 6,
+                "archived_reps": 12,
+                "previous_reps": 12,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 231.485373,
+                "previous_target": 12,
+                "previous_weight": 214.9507035,
+                "support_distance": false,
+                "previous_intensity": [
+                  6,
+                  6.5
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796674560764,
+                "previous_target_type": "reps",
+                "previous_program_week": 7,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 12,
+                "auto_progression_asked_weight": 100
+              }
+            ],
+            "type": "Barbell",
+            "uniq": "d8df04eb-38bb-4cdf-a6c1-e08a4bcb1d2f",
+            "video": "https://s3.boostcamp.app/master-exercise/1971551623.mp4",
+            "custom": false,
+            "source": "coach",
+            "muscles": [],
+            "create_from": "web",
+            "target_type": "reps",
+            "weight_unit": "kg",
+            "alternatives": [],
+            "muscles_list": [
+              {
+                "muscle": "Quadriceps",
+                "percent": "100%"
+              }
+            ],
+            "support_distance": false
+          },
+          {
+            "id": "c287b675-af39-4830-8877-98836ef4c41e",
+            "name": "Hip Adductor (Machine)",
+            "sets": [
+              {
+                "id": "91f7e15f-e336-4bac-9af5-cb9e0eabd1d3",
+                "from": "app",
+                "value": "60",
+                "amount": "12",
+                "custom": false,
+                "source": "user created",
+                "target": 12,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 6,
+                "previous_rpe": 8,
+                "archived_reps": 12,
+                "previous_reps": 12,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 132.277356,
+                "previous_target": 12,
+                "previous_weight": 132.277356,
+                "support_distance": false,
+                "previous_intensity": [
+                  6,
+                  7
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1795123659305,
+                "previous_target_type": "reps",
+                "previous_program_week": 4,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 12,
+                "auto_progression_asked_weight": 60
+              },
+              {
+                "id": "edce7e14-68cf-4307-8fff-d4186579465e",
+                "from": "app",
+                "value": "60",
+                "amount": "12",
+                "custom": false,
+                "source": "user created",
+                "target": 12,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 7,
+                "previous_rpe": 8,
+                "archived_reps": 12,
+                "previous_reps": 12,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 132.277356,
+                "previous_target": 12,
+                "previous_weight": 132.277356,
+                "support_distance": false,
+                "previous_intensity": [
+                  6,
+                  7
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1795123659305,
+                "previous_target_type": "reps",
+                "previous_program_week": 4,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 12,
+                "auto_progression_asked_weight": 60
+              }
+            ],
+            "type": "Barbell",
+            "uniq": "e34de087-3701-47ea-9bf3-07aad9bcc8ad",
+            "video": "",
+            "custom": false,
+            "source": "coach",
+            "muscles": [],
+            "create_from": "web",
+            "target_type": "reps",
+            "weight_unit": "kg",
+            "alternatives": [],
+            "muscles_list": [
+              {
+                "muscle": "Adductors",
+                "percent": "100%"
+              }
+            ],
+            "support_distance": false
+          },
+          {
+            "id": "bf2c2e08-3c5e-4b95-b8c4-fb51a9fd08a2",
+            "name": "Tricep Pushdown (Cable)",
+            "sets": [
+              {
+                "id": "c050d7fc-8c61-43f8-b399-8e5f391b83f3",
+                "from": "app",
+                "value": "62.5",
+                "amount": "12",
+                "custom": false,
+                "source": "user created",
+                "target": 12,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 6,
+                "previous_rpe": 7,
+                "archived_reps": 12,
+                "previous_reps": 10,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 137.7889125,
+                "previous_target": 10,
+                "previous_weight": 154.323582,
+                "support_distance": false,
+                "previous_intensity": [
+                  7,
+                  8
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796336161894,
+                "previous_target_type": "reps",
+                "previous_program_week": 6,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 12,
+                "auto_progression_asked_weight": 60
+              },
+              {
+                "id": "edc4abc6-9041-4c25-a337-764b31e142c1",
+                "from": "app",
+                "value": "62.5",
+                "amount": "12",
+                "custom": false,
+                "source": "user created",
+                "target": 12,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "setStatus": "drop",
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 6.5,
+                "previous_rpe": 7.5,
+                "archived_reps": 12,
+                "previous_reps": 10,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 137.7889125,
+                "previous_target": 10,
+                "previous_weight": 154.323582,
+                "support_distance": false,
+                "previous_intensity": [
+                  7,
+                  8
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796336161894,
+                "previous_target_type": "reps",
+                "previous_program_week": 6,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 12,
+                "auto_progression_asked_weight": 60
+              }
+            ],
+            "type": "Barbell",
+            "uniq": "05ca11c8-0e0c-4352-8c44-46e62f7839a8",
+            "video": "",
+            "custom": false,
+            "source": "coach",
+            "muscles": [],
+            "create_from": "web",
+            "target_type": "reps",
+            "weight_unit": "kg",
+            "alternatives": [],
+            "muscles_list": [
+              {
+                "muscle": "Triceps",
+                "percent": "100%"
+              }
+            ],
+            "support_distance": false
+          },
+          {
+            "id": "f7b9bc4e-bb81-491e-8e07-f6e71d5779ad",
+            "name": "Chest Fly (Machine)",
+            "sets": [
+              {
+                "id": "0c095bb5-3b76-45ba-98ac-f73d8a827e21",
+                "from": "app",
+                "value": "40",
+                "amount": "12",
+                "custom": false,
+                "source": "user created",
+                "target": 12,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 7,
+                "previous_rpe": 6,
+                "archived_reps": 12,
+                "previous_reps": 12,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 88.184904,
+                "previous_target": 12,
+                "previous_weight": 88.184904,
+                "support_distance": false,
+                "previous_intensity": [
+                  7,
+                  8
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796336161894,
+                "previous_target_type": "reps",
+                "previous_program_week": 6,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 12,
+                "auto_progression_asked_weight": 42.5
+              },
+              {
+                "id": "2d782c5d-3ffb-4096-b813-06a8e1e6fd55",
+                "from": "app",
+                "value": "40",
+                "amount": "12",
+                "custom": false,
+                "source": "user created",
+                "target": 12,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 7.5,
+                "previous_rpe": 8.5,
+                "archived_reps": 12,
+                "previous_reps": 12,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 88.184904,
+                "previous_target": 12,
+                "previous_weight": 99.208017,
+                "support_distance": false,
+                "previous_intensity": [
+                  7,
+                  8
+                ],
+                "previous_program_id": "user-0cc4a0d2-ee86-4a1f-bc34-89cfc2ab9433",
+                "previous_finished_at": 1796336161894,
+                "previous_target_type": "reps",
+                "previous_program_week": 6,
+                "previous_intensity_unit": "RPE_range",
+                "auto_progression_asked_reps": 12,
+                "auto_progression_asked_weight": 42.5
+              }
+            ],
+            "type": "Barbell",
+            "uniq": "42587d63-3fd5-4df2-8819-75f31ff85bc6",
+            "video": "",
+            "custom": false,
+            "source": "coach",
+            "muscles": [],
+            "create_from": "web",
+            "target_type": "reps",
+            "weight_unit": "kg",
+            "alternatives": [],
+            "muscles_list": [
+              {
+                "muscle": "Chest",
+                "percent": "100%"
+              },
+              {
+                "muscle": "Front Delts",
+                "percent": "50%"
+              }
+            ],
+            "support_distance": false
+          },
+          {
+            "id": "154e9cf2-1f12-48bc-b526-1a3e08c2abd1",
+            "name": "Hammer Curl (Dumbbell)",
+            "sets": [
+              {
+                "from": "app",
+                "value": "",
+                "amount": "10",
+                "source": "master",
+                "target": 10,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 6,
+                "archived_reps": 10,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 66.138678,
+                "support_distance": false
+              },
+              {
+                "from": "app",
+                "value": "30",
+                "amount": "10",
+                "source": "master",
+                "target": 10,
+                "skipped": false,
+                "intensity": [
+                  6,
+                  7
+                ],
+                "time_unit": "minutes",
+                "valueEmpty": false,
+                "amountEmpty": false,
+                "target_type": "reps",
+                "target_unit": "minutes",
+                "weight_unit": "kg",
+                "archived_rpe": 8,
+                "archived_reps": 10,
+                "intensity_unit": "RPE_range",
+                "archived_weight": 77.161791,
+                "support_distance": false
+              }
+            ],
+            "type": "Dumbbell",
+            "uniq": "2ff1d703-6fd2-45ef-9370-b8fca35f2075",
+            "video": "https://s3.boostcamp.app/master-exercise/2686403567.mp4",
+            "source": "master",
+            "muscles": [
+              "Arms"
+            ],
+            "keepNote": false,
+            "thumbnail": "https://s3.amazonaws.com/s3.boostcamp.app/master_exercise/11154e9cf2-1f12-48bc-b526-1a3e08c2abd1.jpg",
+            "created_at": "2022-02-08T07:04:19.557Z",
+            "equipments": [
+              "Dumbbell"
+            ],
+            "updated_at": "2026-09-29T04:26:15.272Z",
+            "user_notes": "Record that these are in lbs like most my accessories in Canada",
+            "target_type": "reps",
+            "weight_unit": "kg",
+            "alternatives": [
+              {
+                "id": "7277e1d7-4fca-4ffb-9f11-5fe378fba742",
+                "name": "Bicep Curl (Dumbbell)",
+                "sets": [
+                  {
+                    "id": "20bddbec-69f4-48fd-a9c1-96708befe6e3",
+                    "from": "app",
+                    "source": "user created",
+                    "target": 10,
+                    "intensity": [
+                      6,
+                      7
+                    ],
+                    "target_type": "reps",
+                    "target_unit": "minutes",
+                    "intensity_unit": "RPE_range"
+                  },
+                  {
+                    "id": "6a36117e-ee62-4f90-b400-e8f924aef55a",
+                    "from": "app",
+                    "source": "user created",
+                    "target": 10,
+                    "intensity": [
+                      6,
+                      7
+                    ],
+                    "target_type": "reps",
+                    "target_unit": "minutes",
+                    "intensity_unit": "RPE_range"
+                  }
+                ],
+                "type": "Barbell",
+                "video": "",
+                "muscles": [],
+                "original": true,
+                "create_from": "web",
+                "isCoachAlternative": true
+              }
+            ],
+            "muscles_list": [
+              {
+                "muscle": "Biceps",
+                "percent": "100%"
+              },
+              {
+                "muscle": "Forearms",
+                "percent": "50%"
+              }
+            ],
+            "support_distance": false,
+            "isCoachAlternative": false
+          }
+        ],
+        "legacy": {},
+        "title": "Week 1 · Day 4",
+        "type": 1,
+        "name": "April 590 - 1 Calibration"
+      }
     ]
   },
   "code": 200

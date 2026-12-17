@@ -3,6 +3,48 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-17
+
+### Health / Recovery
+
+- Total kcal burned: 213
+
+**Week 1 · Day 4**
+Finished: 2026-12-17 15:58:28
+
+### Hip Thrust (Machine)
+
+  Set 1: 154.0kg x 10 [target RPE: 6-7]
+  Set 2: 163.5kg x 10 [target RPE: 6-7]
+  Set 3: 172.5kg x 10 @ RPE 6 [target RPE: 6-7]
+
+### Leg Extension
+
+  Set 1: 105.0kg x 12 @ RPE 7 [target RPE: 6-7]
+  Set 2: 105.0kg x 12 @ RPE 7 [target RPE: 6-7]
+
+### Hip Adductor (Machine)
+
+  Set 1: 60.0kg x 12 @ RPE 6 [target RPE: 6-7]
+  Set 2: 60.0kg x 12 @ RPE 7 [target RPE: 6-7]
+
+### Tricep Pushdown (Cable)
+
+  Set 1: 62.5kg x 12 @ RPE 6 [target RPE: 6-7]
+  Set 2: 62.5kg x 12 @ RPE 6.5 [target RPE: 6-7]
+
+### Chest Fly (Machine)
+
+  Set 1: 40.0kg x 12 @ RPE 7 [target RPE: 6-7]
+  Set 2: 40.0kg x 12 @ RPE 7.5 [target RPE: 6-7]
+
+### Hammer Curl (Dumbbell)
+
+Exercise notes: Record that these are in lbs like most my accessories in Canada
+
+  Set 1: 30.0kg x 10 @ RPE 6 [target RPE: 6-7]
+  Set 2: 35.0kg x 10 @ RPE 8 [target RPE: 6-7]
+
 ## 2026-12-16
 
 ### Health / Recovery
