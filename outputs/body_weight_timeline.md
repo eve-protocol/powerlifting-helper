@@ -4,13 +4,13 @@ This view merges old Zepp/Xiaomi scale history with newer Health Connect / VeSyn
 
 ## Overall Summary
 
-- Logged days: 887
+- Logged days: 888
 - Average bodyweight: 76.5 kg
 - Lowest bodyweight: 69.5 kg on 2024-01-04
 - Highest bodyweight: 82.5 kg on 2026-12-07
 - First logged day: 2019-03-15 (81.4 kg, Zepp Life)
-- Last logged day: 2026-12-16 (82 kg, VeSync)
-- Net change: 0.6 kg
+- Last logged day: 2026-12-17 (81.7 kg, VeSync)
+- Net change: 0.3 kg
 
 ## Month-by-Month Summary
 
@@ -59,13 +59,12 @@ This view merges old Zepp/Xiaomi scale history with newer Health Connect / VeSyn
 | 2026-09 | 29 | 77.2 kg | 76.2 kg (2026-09-16) | 77.8 kg (2026-09-04) | 76.8 kg | 77.1 kg | +0.3 kg | VeSync | 170 kg | 186.4 kg | 132.5 kg | 148 kg | 187.5 kg | 218.8 kg |
 | 2026-10 | 30 | 78.5 kg | 77 kg (2026-10-18) | 80 kg (2026-10-24) | 77.5 kg | 79.8 kg | +2.3 kg | VeSync | 180 kg | 197.5 kg | 142.5 kg | 150.5 kg | 190 kg | 210 kg |
 | 2026-11 | 29 | 80.7 kg | 79.7 kg (2026-11-01) | 82.1 kg (2026-11-21) | 79.7 kg | 81.5 kg | +1.8 kg | VeSync | - kg | 192.7 kg | 130 kg | 150.8 kg | - kg | 210 kg |
-| 2026-12 | 16 | 81.6 kg | 80.7 kg (2026-12-01) | 82.5 kg (2026-12-07) | 80.7 kg | 82 kg | +1.3 kg | VeSync | 187.5 kg | 190.9 kg | 137.5 kg | 148 kg | 210 kg | 213 kg |
+| 2026-12 | 17 | 81.6 kg | 80.7 kg (2026-12-01) | 82.5 kg (2026-12-07) | 80.7 kg | 81.7 kg | +1 kg | VeSync | 187.5 kg | 190.9 kg | 137.5 kg | 148 kg | 210 kg | 213 kg |
 
 ## Recent Daily Entries
 
 | Date | Weight | Source |
 |---|---:|---|
-| 2026-11-16 | 81 kg | VeSync |
 | 2026-11-17 | 80.5 kg | VeSync |
 | 2026-11-18 | 80.3 kg | VeSync |
 | 2026-11-19 | 81.1 kg | VeSync |
@@ -95,3 +94,4 @@ This view merges old Zepp/Xiaomi scale history with newer Health Connect / VeSyn
 | 2026-12-14 | 82.4 kg | VeSync |
 | 2026-12-15 | 81.9 kg | VeSync |
 | 2026-12-16 | 82 kg | VeSync |
+| 2026-12-17 | 81.7 kg | VeSync |
