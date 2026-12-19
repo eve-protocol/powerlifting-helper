@@ -4,7 +4,7 @@ All five sessions synced, post-meet re-entry complete. Clean history vs YAML anc
 - Squat incl paused 8/35: 4,825 → 4,935.
 - Bench incl paused and Larsen, excluding incline 9/48: 5,017.5 → 5,220.
 - Sumo incl paused 6/22: 3,560 → 3,755.
-- SBD 23/105: 13,402.5 → 13,910 (+507.5, 3.8%). RDL separate 2/12: 1,620 → 1,740. Broad 12-week categories/rounding not used. Dec 16 final bench synced 112.5×6 @7.5 vs live ×5 ~7; if five, SBD 104 reps/13,797.5. Confirm before revising. Whole week 50/367 → 51/374 synced: extra hip thrust ten, last cable lateral 12 not 15, hammer curl swap (lb). No makeup.
+- SBD 23/105: 13,402.5 → 13,910 (+507.5, 3.8%). RDL separate 2/12: 1,620 → 1,740. Broad 12-week categories/rounding not used. Ren confirmed Dec 19 that Dec 16 final bench was 112.5×6 as synced (@7.5); ×5 in chat was a typo. Totals stand. Whole week 50/367 → 51/374 synced: extra hip thrust ten, last cable lateral 12 not 15, hammer curl swap (lb). No makeup.
 
 ## W2 accumulation: 25 SBD sets / 124 reps / 16,155 kg printed; RDL 2/14 / 1,960. Starting calls, not edits.
 
