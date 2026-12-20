@@ -5,6 +5,15 @@
 
 ## 2026-12-19
 
+### Health / Recovery
+
+- Steps: 20456
+- Distance: 16.61 km
+- Total kcal burned: 3380
+- Weight: 83.1 kg
+- Resting heart rate: 47 bpm
+- Sleep: 8.31 h asleep (8.33 h in bed, deep 1.43 h, REM 2.33 h, awake 0.02 h)
+
 **Week 1 · Day 5**
 Finished: 2026-12-19 09:39:27
 
