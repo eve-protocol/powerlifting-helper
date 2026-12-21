@@ -13,16 +13,16 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 151 | 165 | ↓ 14 |
-| Total sets | 434 | 637 | ↓ 203 |
-| Avg sets/session | 2.87 | 3.86 | ↓ 0.99 |
+| Sessions | 152 | 165 | ↓ 13 |
+| Total sets | 437 | 637 | ↓ 200 |
+| Avg sets/session | 2.88 | 3.86 | ↓ 0.98 |
 | Avg RPE | 7.25 | 7.66 | ↓ 0.41 |
 | Avg load | 140.7kg | 130.4kg | ↑ 10.3kg |
-| Tonnage | 226060kg | 310632kg | ↓ 84572kg |
-| Avg tonnage/session | 1497.1kg | 1882.6kg | ↓ 385.5kg |
-| Estimated stress | 88752 | 85231 | ↑ 3522 |
-| Real stress | 101805 | 175452 | ↓ 73648 |
-| Avg est stress/session | 588 | 516 | ↑ 71 |
+| Tonnage | 227740kg | 310632kg | ↓ 82892kg |
+| Avg tonnage/session | 1498.3kg | 1882.6kg | ↓ 384.3kg |
+| Estimated stress | 89501 | 85231 | ↑ 4271 |
+| Real stress | 102484 | 175452 | ↓ 72969 |
+| Avg est stress/session | 589 | 516 | ↑ 72 |
 | Avg real stress/session | 674 | 1063 | ↓ 389 |
 
 - Top single: 187.5kg x 1 @ -
@@ -36,17 +36,17 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 203 | 213 | ↓ 10 |
-| Total sets | 586 | 825 | ↓ 239 |
+| Sessions | 204 | 213 | ↓ 9 |
+| Total sets | 589 | 825 | ↓ 236 |
 | Avg sets/session | 2.89 | 3.87 | ↓ 0.98 |
-| Avg RPE | 7.71 | 8.26 | ↓ 0.55 |
+| Avg RPE | 7.70 | 8.26 | ↓ 0.56 |
 | Avg load | 98.9kg | 94.6kg | ↑ 4.3kg |
-| Tonnage | 233723.5kg | 350252.5kg | ↓ 116529kg |
-| Avg tonnage/session | 1151.3kg | 1644.4kg | ↓ 493.1kg |
-| Estimated stress | 84636 | 85325 | ↓ 689 |
-| Real stress | 120212 | 183652 | ↓ 63440 |
-| Avg est stress/session | 417 | 401 | ↑ 16 |
-| Avg real stress/session | 592 | 862 | ↓ 270 |
+| Tonnage | 235373.5kg | 350252.5kg | ↓ 114879kg |
+| Avg tonnage/session | 1153.8kg | 1644.4kg | ↓ 490.6kg |
+| Estimated stress | 85423 | 85325 | ↑ 98 |
+| Real stress | 120964 | 183652 | ↓ 62688 |
+| Avg est stress/session | 419 | 401 | ↑ 18 |
+| Avg real stress/session | 593 | 862 | ↓ 269 |
 
 - Top single: 142.5kg x 1 @ 9.50
 - Previous top single: 132.5kg x 1 @ 10

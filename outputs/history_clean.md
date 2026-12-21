@@ -3,6 +3,43 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-21
+
+### Health / Recovery
+
+- Steps: 11
+- Distance: 0.01 km
+- Total kcal burned: 223
+
+**Week 2 · Day 1**
+Finished: 2026-12-21 16:19:39
+
+### Squat (Paused)
+
+  Set 1: 140.0kg x 4 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=250, real_stress=226]
+  Set 2: 140.0kg x 4 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=250, real_stress=226]
+  Set 3: 140.0kg x 4 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=250, real_stress=226]
+
+### Bench Press (Paused)
+
+  Set 1: 107.5kg x 5 @ RPE 6 [target RPE: 6.5-7.5] [est_stress=245, real_stress=199]
+  Set 2: 110.0kg x 5 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=262, real_stress=238]
+  Set 3: 112.5kg x 5 @ RPE 7.5 [target RPE: 6.5-7.5] [est_stress=280, real_stress=316]
+
+### Pull-Up (Weighted)
+
+  Set 1: 25.0kg x 5 @ RPE 7.5 [target RPE: 7-8]
+  Set 2: 25.0kg x 5 @ RPE 9 [target RPE: 7-8]
+  Set 3: 20.0kg x 5 @ RPE 7 [target RPE: 7-8]
+
+### Cable Crunch
+
+Exercise notes: Way better abs engagement on the third set
+
+  Set 1: 93.0kg x 12 [target RPE: 7-8]
+  Set 2: 91.0kg x 12 [target RPE: 7-8]
+  Set 3: 85.0kg x 16 @ RPE 9.5 [target: 12 reps, target RPE: 7-8]
+
 ## 2026-12-19
 
 ### Health / Recovery

@@ -1,6 +1,6 @@
 # Last 12 Weeks Training History
 
-**Period:** 2026-09-28 to 2026-12-19
+**Period:** 2026-10-05 to 2026-12-21
 ---
 
 ## Format Guide
@@ -22,6 +22,7 @@
 
 | Week | Squat Sets | Bench Sets | Deadlift Sets |
 |------|------------|------------|---------------|
+| 2026-W52 | 3 (-5) | 3 (-8) | 0 (-8) |
 | 2026-W51 | 8 (-1) | 11 (+1) | 8 (+2) |
 | 2026-W50 | 9 (+1) | 10 (-3) | 6 (-2) |
 | 2026-W49 | 8 (=) | 13 (=) | 8 (=) |
@@ -32,14 +33,14 @@
 | 2026-W44 | 9 (+2) | 13 (+3) | 9 (+2) |
 | 2026-W43 | 7 (-3) | 10 (=) | 7 (-1) |
 | 2026-W42 | 10 (+2) | 10 (=) | 8 (+2) |
-| 2026-W41 | 8 (+1) | 10 (=) | 6 (+1) |
-| 2026-W40 | 7 | 10 | 5 |
+| 2026-W41 | 8 | 10 | 6 |
 
 ### Volume (kg) with Week-over-Week Change
 
 ```
 Week       │ Squat Volume      │ Bench Volume      │ Deadlift Volume
 ───────────┼───────────────────┼───────────────────┼───────────────────
+2026-W52  │   1680kg (-3251) │   1645kg (-4100) │      0kg (-5495)
 2026-W51  │   4931kg (+1658) │   5745kg (+2582) │   5495kg (+2900)
 2026-W50  │   3273kg (-1253) │   3163kg (-1930) │   2595kg (-2777)
 2026-W49  │   4526kg   (+82) │   5093kg    (-7) │   5372kg  (+187)
@@ -50,8 +51,7 @@ Week       │ Squat Volume      │ Bench Volume      │ Deadlift Volume
 2026-W44  │   5275kg  (+865) │   6285kg  (+661) │   5705kg (+1220)
 2026-W43  │   4410kg  (+970) │   5624kg (+3255) │   4485kg  (+695)
 2026-W42  │   3440kg  (+505) │   2369kg  (-685) │   3790kg (+1280)
-2026-W41  │   2935kg  (+695) │   3054kg  (+432) │   2510kg  (+920)
-2026-W40  │   2240kg         │   2622kg         │   1590kg        
+2026-W41  │   2935kg         │   3054kg         │   2510kg        
 ```
 
 ### Estimated Stress with Week-over-Week Change
@@ -59,6 +59,7 @@ Week       │ Squat Volume      │ Bench Volume      │ Deadlift Volume
 ```
 Week       │ Squat Est Stress │ Bench Est Stress │ Deadlift Est Stress
 ───────────┼──────────────────┼──────────────────┼─────────────────────
+2026-W52  │     749 (-1276) │     780 (-1475) │       0 (-2388)
 2026-W51  │    2025  (+847) │    2255 (+1032) │    2388 (+1351)
 2026-W50  │    1178  (-940) │    1223 (-1153) │    1037 (-1500)
 2026-W49  │    2118  (+151) │    2376   (+25) │    2537   (+89)
@@ -69,8 +70,7 @@ Week       │ Squat Est Stress │ Bench Est Stress │ Deadlift Est Stress
 2026-W44  │    2453 (+1465) │    2680  (+884) │    2668  (+967)
 2026-W43  │     988  (-322) │    1796  (+882) │    1701 (+1165)
 2026-W42  │    1310  (+114) │     914  (-160) │     536  (-471)
-2026-W41  │    1196   (-53) │    1074  (-240) │    1007   (-93)
-2026-W40  │    1249         │    1314         │    1100        
+2026-W41  │    1196         │    1074         │    1007        
 ```
 
 ### Real Stress with Week-over-Week Change
@@ -78,6 +78,7 @@ Week       │ Squat Est Stress │ Bench Est Stress │ Deadlift Est Stress
 ```
 Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 ───────────┼───────────────────┼───────────────────┼──────────────────────
+2026-W52  │     679  (-134) │     745 (-1351) │       0 (-2146)
 2026-W51  │     813  (-195) │    2096 (+1011) │    2146 (+1935)
 2026-W50  │    1008 (-1356) │    1085 (-1591) │     211 (-2772)
 2026-W49  │    2364  (+270) │    2676  (-150) │    2983  (+350)
@@ -88,14 +89,14 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 2026-W44  │    1277  (-633) │    2564   (+91) │    2231  (+483)
 2026-W43  │    1910 (+1053) │    2473 (+1244) │    1748  (+565)
 2026-W42  │     857   (-84) │    1229  (-220) │    1183  (-171)
-2026-W41  │     941  (-111) │    1449   (+35) │    1354  (+429)
-2026-W40  │    1052         │    1414         │     925        
+2026-W41  │     941         │    1449         │    1354        
 ```
 
 ### Volume Graphs
 
 **Squat Volume (kg)**
 ```
+2026-W52 │██████░░░░░░░░░░░░░░░░░░░│ 1,680kg
 2026-W51 │███████████████████░░░░░░│ 4,931kg
 2026-W50 │████████████░░░░░░░░░░░░░│ 3,273kg
 2026-W49 │█████████████████░░░░░░░░│ 4,526kg
@@ -107,11 +108,11 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 2026-W43 │█████████████████░░░░░░░░│ 4,410kg
 2026-W42 │█████████████░░░░░░░░░░░░│ 3,440kg
 2026-W41 │███████████░░░░░░░░░░░░░░│ 2,935kg
-2026-W40 │████████░░░░░░░░░░░░░░░░░│ 2,240kg
 ```
 
 **Bench Volume (kg)**
 ```
+2026-W52 │██████░░░░░░░░░░░░░░░░░░░│ 1,645kg
 2026-W51 │██████████████████████░░░│ 5,745kg
 2026-W50 │████████████░░░░░░░░░░░░░│ 3,163kg
 2026-W49 │███████████████████░░░░░░│ 5,093kg
@@ -123,11 +124,11 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 2026-W43 │█████████████████████░░░░│ 5,624kg
 2026-W42 │█████████░░░░░░░░░░░░░░░░│ 2,369kg
 2026-W41 │███████████░░░░░░░░░░░░░░│ 3,054kg
-2026-W40 │██████████░░░░░░░░░░░░░░░│ 2,622kg
 ```
 
 **Deadlift Volume (kg)**
 ```
+2026-W52 │░░░░░░░░░░░░░░░░░░░░░░░░░│ 0kg
 2026-W51 │█████████████████████░░░░│ 5,495kg
 2026-W50 │██████████░░░░░░░░░░░░░░░│ 2,595kg
 2026-W49 │████████████████████░░░░░│ 5,372kg
@@ -139,12 +140,47 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 2026-W43 │█████████████████░░░░░░░░│ 4,485kg
 2026-W42 │██████████████░░░░░░░░░░░│ 3,790kg
 2026-W41 │█████████░░░░░░░░░░░░░░░░│ 2,510kg
-2026-W40 │██████░░░░░░░░░░░░░░░░░░░│ 1,590kg
 ```
 
 ---
 
 ## 📋 Detailed Training Log
+
+## 2026-W52
+
+**Weekly Summary:** Squat: 3 sets / 1,680kg | Bench: 3 sets / 1,645kg | Deadlift: 0 sets / 0kg
+**Stress Summary:** Squat est/real: 749/679 | Bench est/real: 780/745 | Deadlift est/real: 0/0
+
+### 2026-12-21 (Monday)
+
+### Health / Recovery
+
+- Steps: 11
+- Distance: 0.01 km
+- Total kcal burned: 223
+
+**Squat (Paused)**
+- Set 1: 4 × 140kg @ RPE 6.5 [target_reps=4, target_intensity=[6.5, 7.5]RPE_range; est_stress=250; real_stress=226]
+- Set 2: 4 × 140kg @ RPE 6.5 [target_reps=4, target_intensity=[6.5, 7.5]RPE_range; est_stress=250; real_stress=226]
+- Set 3: 4 × 140kg @ RPE 6.5 [target_reps=4, target_intensity=[6.5, 7.5]RPE_range; est_stress=250; real_stress=226]
+
+**Bench Press (Paused)**
+- Set 1: 5 × 107kg @ RPE 6 [target_reps=5, target_intensity=[6.5, 7.5]RPE_range; est_stress=241; real_stress=196]
+- Set 2: 5 × 110kg @ RPE 6.5 [target_reps=5, target_intensity=[6.5, 7.5]RPE_range; est_stress=262; real_stress=238]
+- Set 3: 5 × 112kg @ RPE 7.5 [target_reps=5, target_intensity=[6.5, 7.5]RPE_range; est_stress=277; real_stress=311]
+
+**Pull-Up (Weighted)**
+- Set 1: 5 × 25kg @ RPE 7.5 [target_reps=5, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 5 × 25kg @ RPE 9 [target_reps=5, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 5 × 20kg @ RPE 7 [target_reps=5, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Cable Crunch**
+- Exercise notes: Way better abs engagement on the third set
+- Set 1: 12 × 93kg @ RPE - [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 91kg @ RPE - [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 16 × 85kg @ RPE 9.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+---
 
 ## 2026-W51
 
@@ -1827,150 +1863,5 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 - Set 1: 2 × 120kg @ RPE 6.5 [target_reps=2, target_intensity=[6, 6.5]RPE_range; est_stress=121; real_stress=128]
 - Set 2: 2 × 122kg @ RPE 7 [target_reps=2, target_intensity=[6, 6.5]RPE_range; est_stress=127; real_stress=148]
 - Set 3: 10 × 100kg @ RPE 7 [target_reps=2, target_intensity=[6, 6.5]RPE_range; est_stress=70; real_stress=408]
-
----
-
-## 2026-W40
-
-**Weekly Summary:** Squat: 7 sets / 2,240kg | Bench: 10 sets / 2,622kg | Deadlift: 5 sets / 1,590kg
-**Stress Summary:** Squat est/real: 1249/1052 | Bench est/real: 1314/1414 | Deadlift est/real: 1100/925
-
-### 2026-09-28 (Monday)
-
-### Health / Recovery
-
-- Steps: 5664
-- Distance: 4.61 km
-- Total kcal burned: 2274
-- Weight: 77.8 kg
-- Resting heart rate: 41 bpm
-- Sleep: 6.72 h asleep (7.37 h in bed, deep 1.22 h, REM 1.13 h, awake 0.65 h)
-
-**Squat (Low Bar)**
-- Set 1: 3 × 145kg @ RPE - [target_reps=3, target_intensity=[6, 6.5]RPE_range; est_stress=200; real_stress=-]
-- Set 2: 3 × 145kg @ RPE 6 [target_reps=3, target_intensity=[6, 6.5]RPE_range; est_stress=200; real_stress=189]
-
-**Bench Press (Barbell)**
-- Set 1: 3 × 115kg @ RPE 6 [target_reps=3, target_intensity=[6.5, 7]RPE_range; est_stress=178; real_stress=151]
-- Set 2: 3 × 117kg @ RPE 6.5 [target_reps=3, target_intensity=[6.5, 7]RPE_range; est_stress=187; real_stress=178]
-- Set 3: 3 × 117kg @ RPE 7.5 [target_reps=3, target_intensity=[6.5, 7]RPE_range; est_stress=187; real_stress=221]
-
-**Pull-Up (Weighted)**
-- Set 1: 5 × 25kg @ RPE 7.5 [target_reps=5, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 5 × 25kg @ RPE 8 [target_reps=5, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-### 2026-09-29 (Tuesday)
-
-### Health / Recovery
-
-- Steps: 6871
-- Distance: 5.81 km
-- Total kcal burned: 2347
-- Weight: 77.5 kg
-- Resting heart rate: 43 bpm
-- Sleep: 3.18 h asleep (3.38 h in bed, deep 0.83 h, REM 1.05 h, awake 0.20 h)
-
-**Sumo Deadlift (Barbell)**
-- Set 1: 2 × 170kg @ RPE - [target_reps=2, target_intensity=[6.5, 7]RPE_range; est_stress=187; real_stress=-]
-- Set 2: 2 × 180kg @ RPE 6.5 [target_reps=2, target_intensity=[6.5, 7]RPE_range; est_stress=222; real_stress=211]
-
-**Incline Bench Press (Dumbbell)**
-- Set 1: 5 × 45kg @ RPE 6.5 [target_reps=5, target_intensity=[7, 7.5]RPE_range; est_stress=20; real_stress=17]
-- Set 2: 5 × 50kg @ RPE 8 [target_reps=5, target_intensity=[7, 7.5]RPE_range; est_stress=27; real_stress=32]
-
-**Seated Row (Cable)**
-- Exercise notes: Today felt pretty hard, but also I did 10 reps for whatever reason didn't notice it was 8 today
-- Set 1: 10 × 34kg @ RPE 8 [target_reps=8, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 10 × 34kg @ RPE 8 [target_reps=8, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-**Cable Crunch**
-- Set 1: 12 × 89kg @ RPE 6 [target_reps=12, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 12 × 91kg @ RPE 7.5 [target_reps=12, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-### 2026-09-30 (Wednesday)
-
-### Health / Recovery
-
-- Steps: 5614
-- Distance: 4.57 km
-- Total kcal burned: 2454
-- Weight: 77.1 kg
-- Resting heart rate: 42 bpm
-- Sleep: 6.50 h asleep (7.10 h in bed, deep 0.97 h, REM 1.17 h, awake 0.60 h)
-
-**Squat (Low Bar)**
-- Set 1: 1 × 170kg @ RPE 8.5 [target_reps=1, target_intensity=[8, 8.5]RPE_range; est_stress=164; real_stress=172]
-- Set 2: 2 × 155kg @ RPE 7.5 [target_reps=2, target_intensity=[7.5, 8]RPE_range; est_stress=225; real_stress=213]
-- Set 3: 2 × 155kg @ RPE 7.5 [target_reps=2, target_intensity=[7.5, 8]RPE_range; est_stress=225; real_stress=213]
-
-**Bench Press (Barbell)**
-- Set 1: 1 × 132kg @ RPE 9.5 [target_reps=1, target_intensity=[8, 8.5]RPE_range; est_stress=123; real_stress=158]
-- Set 2: 2 × 120kg @ RPE 7.5 [target_reps=2, target_intensity=[7.5, 8]RPE_range; est_stress=168; real_stress=159]
-- Set 3: 2 × 122kg @ RPE 7.5 [target_reps=2, target_intensity=[7.5, 8]RPE_range; est_stress=176; real_stress=167]
-
-**Pull-Up (Weighted)**
-- Set 1: 4 × 27kg @ RPE 7 [target_reps=4, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 4 × 27kg @ RPE 8 [target_reps=4, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-**Leg Curl**
-- Set 1: 8 × 27kg @ RPE 7 [target_reps=8, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 8 × 27kg @ RPE 7.5 [target_reps=8, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-### 2026-10-02 (Friday)
-
-### Health / Recovery
-
-- Steps: 4667
-- Distance: 3.79 km
-- Total kcal burned: 2365
-- Weight: 77.5 kg
-- Resting heart rate: 45 bpm
-- Sleep: 6.38 h asleep (6.87 h in bed, deep 0.60 h, REM 1.50 h, awake 0.48 h)
-
-**Chest Fly (Machine)**
-- Set 1: 10 × 40kg @ RPE 7 [target_reps=10, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 10 × 40kg @ RPE 7.5 [target_reps=10, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-**Rear Delt Fly (Cable)**
-- Exercise notes: It's a pretty light exercise on overall fatigue so rpe 10 is acceptable it's a very small muscle. I wanted to test the condo cable machine again.
-- Set 1: 10 × 10kg @ RPE 10 [target_reps=15, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 10 × 10kg @ RPE 10 [target_reps=15, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-**Lateral Raise (Cable)**
-- Set 1: 10 × 15kg @ RPE 7.5 [target_reps=10, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 10 × 15kg @ RPE 9 [target_reps=10, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-**Tricep Pushdown (Cable)**
-- Set 1: 10 × 62kg @ RPE 7.5 [target_reps=8, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 10 × 62kg @ RPE 7.5 [target_reps=8, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-**Bicep Curl (Dumbbell)**
-- Set 1: 10 × 13kg @ RPE 8 [target_reps=8, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-- Set 2: 10 × 13kg @ RPE 8.5 [target_reps=8, target_intensity=[7, 7.5]RPE_range; est_stress=-; real_stress=-]
-
-### 2026-10-03 (Saturday)
-
-### Health / Recovery
-
-- Steps: 16875
-- Distance: 13.67 km
-- Total kcal burned: 2941
-- Weight: 77.3 kg
-- Resting heart rate: 44 bpm
-- Sleep: 8.93 h asleep (8.97 h in bed, deep 1.58 h, REM 2.33 h, awake 0.03 h)
-
-**Sumo Deadlift (Barbell)**
-- Set 1: 1 × 190kg @ RPE 8 [target_reps=1, target_intensity=[8, 8.5]RPE_range; est_stress=180; real_stress=171]
-- Set 2: 2 × 180kg @ RPE 8.5 [target_reps=2, target_intensity=[7.5, 8]RPE_range; est_stress=277; real_stress=321]
-- Set 3: 2 × 170kg @ RPE 7.5 [target_reps=2, target_intensity=[7.5, 8]RPE_range; est_stress=233; real_stress=221]
-
-**Squat (Low Bar)**
-- Set 1: 2 × 145kg @ RPE 6 [target_reps=2, target_intensity=[5.5, 6]RPE_range; est_stress=119; real_stress=126]
-- Set 2: 2 × 145kg @ RPE 6.5 [target_reps=2, target_intensity=[5.5, 6]RPE_range; est_stress=119; real_stress=140]
-
-**Bench Press (Barbell)**
-- Exercise notes: Positioning was better on set 2
-- Set 1: 2 × 122kg @ RPE 8.5 [target_reps=2, target_intensity=[6, 6.5]RPE_range; est_stress=127; real_stress=204]
-- Set 2: 2 × 120kg @ RPE 6.5 [target_reps=2, target_intensity=[6, 6.5]RPE_range; est_stress=121; real_stress=128]
 
 ---
