@@ -13,17 +13,17 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 152 | 165 | ↓ 13 |
-| Total sets | 437 | 637 | ↓ 200 |
+| Sessions | 153 | 165 | ↓ 12 |
+| Total sets | 440 | 637 | ↓ 197 |
 | Avg sets/session | 2.88 | 3.86 | ↓ 0.98 |
 | Avg RPE | 7.25 | 7.66 | ↓ 0.41 |
 | Avg load | 140.7kg | 130.4kg | ↑ 10.3kg |
-| Tonnage | 227740kg | 310632kg | ↓ 82892kg |
-| Avg tonnage/session | 1498.3kg | 1882.6kg | ↓ 384.3kg |
-| Estimated stress | 89501 | 85231 | ↑ 4271 |
-| Real stress | 102484 | 175452 | ↓ 72969 |
-| Avg est stress/session | 589 | 516 | ↑ 72 |
-| Avg real stress/session | 674 | 1063 | ↓ 389 |
+| Tonnage | 230100kg | 310632kg | ↓ 80532kg |
+| Avg tonnage/session | 1503.9kg | 1882.6kg | ↓ 378.7kg |
+| Estimated stress | 90694 | 85231 | ↑ 5463 |
+| Real stress | 103750 | 175452 | ↓ 71703 |
+| Avg est stress/session | 593 | 516 | ↑ 76 |
+| Avg real stress/session | 678 | 1063 | ↓ 385 |
 
 - Top single: 187.5kg x 1 @ -
 - Previous top single: 172.5kg x 1 @ 10
@@ -36,17 +36,17 @@ Comparison baseline: 2025
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 205 | 213 | ↓ 8 |
-| Total sets | 592 | 825 | ↓ 233 |
+| Sessions | 206 | 213 | ↓ 7 |
+| Total sets | 596 | 825 | ↓ 229 |
 | Avg sets/session | 2.89 | 3.87 | ↓ 0.98 |
 | Avg RPE | 7.70 | 8.26 | ↓ 0.56 |
 | Avg load | 98.7kg | 94.6kg | ↑ 4.1kg |
-| Tonnage | 236243.5kg | 350252.5kg | ↓ 114009kg |
-| Avg tonnage/session | 1152.4kg | 1644.4kg | ↓ 492kg |
-| Estimated stress | 85514 | 85325 | ↑ 189 |
-| Real stress | 121058 | 183652 | ↓ 62594 |
-| Avg est stress/session | 417 | 401 | ↑ 16 |
-| Avg real stress/session | 590 | 862 | ↓ 272 |
+| Tonnage | 239016kg | 350252.5kg | ↓ 111236.5kg |
+| Avg tonnage/session | 1160.3kg | 1644.4kg | ↓ 484.1kg |
+| Estimated stress | 86880 | 85325 | ↑ 1555 |
+| Real stress | 122236 | 183652 | ↓ 61416 |
+| Avg est stress/session | 422 | 401 | ↑ 21 |
+| Avg real stress/session | 593 | 862 | ↓ 269 |
 
 - Top single: 142.5kg x 1 @ 9.50
 - Previous top single: 132.5kg x 1 @ 10
