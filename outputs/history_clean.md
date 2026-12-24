@@ -3,6 +3,47 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-24
+
+**Week 2 · Day 4**
+Finished: 2026-12-24 16:56:12
+
+### Hip Thrust (Machine)
+
+  Set 1: 172.5kg x 10 [target RPE: 6-7.5]
+  Set 2: 186.0kg x 10 @ RPE 6.5 [target RPE: 6-7.5]
+  Set 3: 186.0kg x 10 @ RPE 7.5 [target RPE: 6-7.5]
+
+### Leg Extension
+
+  Set 1: 105.0kg x 12 @ RPE 7.5 [target RPE: 7-8]
+  Set 2: 105.0kg x 12 @ RPE 7 [target RPE: 7-8]
+  Set 3: 105.0kg x 12 @ RPE 7.5 [target RPE: 7-8]
+
+### Hip Adductor (Machine)
+
+  Set 1: 60.0kg x 12 @ RPE 7.5 [target RPE: 6-7.5]
+  Set 2: 60.0kg x 12 @ RPE 8.5 [target RPE: 6-7.5]
+  Set 3: 60.0kg x 12 @ RPE 9 [target RPE: 6-7.5]
+
+### Tricep Pushdown (Cable)
+
+  Set 1: 62.5kg x 12 @ RPE 7 [target RPE: 7-8]
+  Set 2: 62.5kg x 12 @ RPE 8 [target RPE: 7-8]
+  Set 3: 62.5kg x 12 @ RPE 8 [target RPE: 7-8]
+
+### Chest Fly (Machine)
+
+  Set 1: 40.0kg x 12 @ RPE 6 [target RPE: 7-8]
+  Set 2: 40.0kg x 12 @ RPE 6.5 [target RPE: 7-8]
+  Set 3: 45.0kg x 12 @ RPE 8 [target RPE: 7-8]
+
+### Bicep Curl (Dumbbell)
+
+  Set 1: 16.0kg x 10 @ RPE 8 [target RPE: 7-8]
+  Set 2: 16.0kg x 10 @ RPE 8.5 [target RPE: 7-8]
+  Set 3: 16.0kg x 10 @ RPE 9 [target RPE: 7-8]
+
 ## 2026-12-23
 
 ### Health / Recovery

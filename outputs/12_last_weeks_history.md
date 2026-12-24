@@ -1,6 +1,6 @@
 # Last 12 Weeks Training History
 
-**Period:** 2026-10-05 to 2026-12-23
+**Period:** 2026-10-05 to 2026-12-24
 ---
 
 ## Format Guide
@@ -238,6 +238,38 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 - Set 1: 4 × 25kg @ RPE 7.5 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 - Set 2: 4 × 25kg @ RPE 7 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 - Set 3: 4 × 25kg @ RPE 7.5 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+### 2026-12-24 (Thursday)
+
+**Hip Thrust (Machine)**
+- Set 1: 10 × 172kg @ RPE - [target_reps=10, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 10 × 186kg @ RPE 6.5 [target_reps=10, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 10 × 186kg @ RPE 7.5 [target_reps=10, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+
+**Leg Extension**
+- Set 1: 12 × 105kg @ RPE 7.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 105kg @ RPE 7 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 12 × 105kg @ RPE 7.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Hip Adductor (Machine)**
+- Set 1: 12 × 60kg @ RPE 7.5 [target_reps=12, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 60kg @ RPE 8.5 [target_reps=12, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 12 × 60kg @ RPE 9 [target_reps=12, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+
+**Tricep Pushdown (Cable)**
+- Set 1: 12 × 62kg @ RPE 7 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 62kg @ RPE 8 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 12 × 62kg @ RPE 8 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Chest Fly (Machine)**
+- Set 1: 12 × 40kg @ RPE 6 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 40kg @ RPE 6.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 12 × 45kg @ RPE 8 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Bicep Curl (Dumbbell)**
+- Set 1: 10 × 16kg @ RPE 8 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 10 × 16kg @ RPE 8.5 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 10 × 16kg @ RPE 9 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 
 ---
 
