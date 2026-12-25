@@ -221,7 +221,12 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 
 ### Health / Recovery
 
-- Total kcal burned: 223
+- Steps: 4190
+- Distance: 4.23 km
+- Total kcal burned: 2452
+- Weight: 81.8 kg
+- Resting heart rate: 46 bpm
+- Sleep: 7.18 h asleep (7.40 h in bed, deep 0.63 h, REM 1.53 h, awake 0.22 h)
 
 **Squat (Low Bar)**
 - Set 1: 4 × 155kg @ RPE 7.5 [target_reps=4, target_intensity=[7, 7.5]RPE_range; est_stress=360; real_stress=381]
@@ -240,6 +245,15 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 - Set 3: 4 × 25kg @ RPE 7.5 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 
 ### 2026-12-24 (Thursday)
+
+### Health / Recovery
+
+- Steps: 13672
+- Distance: 11.07 km
+- Total kcal burned: 2910
+- Weight: 81.7 kg
+- Resting heart rate: 49 bpm
+- Sleep: 7.60 h asleep (7.77 h in bed, deep 0.98 h, REM 1 h, awake 0.17 h)
 
 **Hip Thrust (Machine)**
 - Set 1: 10 × 172kg @ RPE - [target_reps=10, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]

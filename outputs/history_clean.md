@@ -5,6 +5,15 @@
 
 ## 2026-12-24
 
+### Health / Recovery
+
+- Steps: 13672
+- Distance: 11.07 km
+- Total kcal burned: 2910
+- Weight: 81.7 kg
+- Resting heart rate: 49 bpm
+- Sleep: 7.60 h asleep (7.77 h in bed, deep 0.98 h, REM 1 h, awake 0.17 h)
+
 **Week 2 · Day 4**
 Finished: 2026-12-24 16:56:12
 
@@ -48,7 +57,12 @@ Finished: 2026-12-24 16:56:12
 
 ### Health / Recovery
 
-- Total kcal burned: 223
+- Steps: 4190
+- Distance: 4.23 km
+- Total kcal burned: 2452
+- Weight: 81.8 kg
+- Resting heart rate: 46 bpm
+- Sleep: 7.18 h asleep (7.40 h in bed, deep 0.63 h, REM 1.53 h, awake 0.22 h)
 
 **Week 2 · Day 3**
 Finished: 2026-12-23 15:53:08
