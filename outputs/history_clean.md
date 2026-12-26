@@ -3,6 +3,42 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-26
+
+### Health / Recovery
+
+- Total kcal burned: 108
+
+**Week 2 · Day 5**
+Finished: 2026-12-26 10:24:38
+
+### Sumo Deadlift (Barbell)
+
+Exercise notes: Last set was between 7.5 to 8 I'd say
+
+  Set 1: 180.0kg x 4 @ RPE 7.5 [target RPE: 7-7.5] [est_stress=450, real_stress=476]
+  Set 2: 170.0kg x 6 @ RPE 7 [target RPE: 6.5-7.5] [est_stress=535, real_stress=535]
+  Set 3: 170.0kg x 6 @ RPE 8 [target RPE: 6.5-7.5] [est_stress=535, real_stress=668]
+
+### Romanian Deadlift (Barbell)
+
+Exercise notes: First set felt around 7.5 to 8 So much more difficult right after deadlifts lol. But still happy about the outcome
+
+  Set 1: 145.0kg x 7 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=369, real_stress=436]
+  Set 2: 145.0kg x 7 @ RPE 8.5 [target RPE: 6-7.5] [est_stress=369, real_stress=532]
+
+### Squat (Low Bar)
+
+  Set 1: 152.5kg x 4 @ RPE 7 [target RPE: 6-7] [est_stress=293, real_stress=323]
+  Set 2: 152.5kg x 4 @ RPE 7.5 [target RPE: 6-7] [est_stress=293, real_stress=363]
+  Set 3: 152.5kg x 4 @ RPE 6.5 [target RPE: 6-7] [est_stress=293, real_stress=293]
+
+### Larsen Press (Barbell)
+
+  Set 1: 107.5kg x 6 @ RPE 6.5 [target RPE: 6-7.5] [est_stress=280, real_stress=266]
+  Set 2: 110.0kg x 6 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=300, real_stress=354]
+  Set 3: 110.0kg x 6 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=300, real_stress=354]
+
 ## 2026-12-24
 
 ### Health / Recovery
