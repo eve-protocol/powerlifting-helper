@@ -13,17 +13,17 @@ Comparison baseline: 2026-Q3
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 37 | 39 | ↓ 2 |
-| Total sets | 100 | 96 | ↑ 4 |
-| Avg sets/session | 2.70 | 2.46 | ↑ 0.24 |
-| Avg RPE | 6.94 | 7.14 | ↓ 0.20 |
+| Sessions | 38 | 39 | ↓ 1 |
+| Total sets | 103 | 96 | ↑ 7 |
+| Avg sets/session | 2.71 | 2.46 | ↑ 0.25 |
+| Avg RPE | 6.96 | 7.14 | ↓ 0.18 |
 | Avg load | 142.9kg | 141.6kg | ↑ 1.3kg |
-| Tonnage | 52770kg | 53520kg | ↓ 750kg |
-| Avg tonnage/session | 1426.2kg | 1372.3kg | ↑ 53.9kg |
-| Estimated stress | 22612 | 25739 | ↓ 3127 |
-| Real stress | 20493 | 23798 | ↓ 3305 |
-| Avg est stress/session | 611 | 660 | ↓ 49 |
-| Avg real stress/session | 554 | 610 | ↓ 56 |
+| Tonnage | 54480kg | 53520kg | ↑ 960kg |
+| Avg tonnage/session | 1433.7kg | 1372.3kg | ↑ 61.4kg |
+| Estimated stress | 23402 | 25739 | ↓ 2337 |
+| Real stress | 21349 | 23798 | ↓ 2449 |
+| Avg est stress/session | 616 | 660 | ↓ 44 |
+| Avg real stress/session | 562 | 610 | ↓ 48 |
 
 - Top single: 187.5kg x 1 @ -
 - Previous top single: 172.5kg x 1 @ 9
@@ -36,17 +36,17 @@ Comparison baseline: 2026-Q3
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 49 | 52 | ↓ 3 |
-| Total sets | 142 | 134 | ↑ 8 |
+| Sessions | 50 | 52 | ↓ 2 |
+| Total sets | 145 | 134 | ↑ 11 |
 | Avg sets/session | 2.90 | 2.58 | ↑ 0.32 |
 | Avg RPE | 7.21 | 7.53 | ↓ 0.32 |
-| Avg load | 101.3kg | 98.9kg | ↑ 2.4kg |
-| Tonnage | 61515.5kg | 53262.5kg | ↑ 8253kg |
-| Avg tonnage/session | 1255.4kg | 1024.3kg | ↑ 231.1kg |
-| Estimated stress | 25823 | 23977 | ↑ 1846 |
-| Real stress | 27665 | 26539 | ↑ 1126 |
-| Avg est stress/session | 527 | 461 | ↑ 66 |
-| Avg real stress/session | 565 | 510 | ↑ 54 |
+| Avg load | 101.5kg | 98.9kg | ↑ 2.6kg |
+| Tonnage | 63178kg | 53262.5kg | ↑ 9915.5kg |
+| Avg tonnage/session | 1263.6kg | 1024.3kg | ↑ 239.3kg |
+| Estimated stress | 26628 | 23977 | ↑ 2651 |
+| Real stress | 28548 | 26539 | ↑ 2009 |
+| Avg est stress/session | 533 | 461 | ↑ 72 |
+| Avg real stress/session | 571 | 510 | ↑ 61 |
 
 - Top single: 142.5kg x 1 @ 9.50
 - Previous top single: 137.5kg x 1 @ 9.50

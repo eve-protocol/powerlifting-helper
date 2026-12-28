@@ -3,6 +3,39 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-28
+
+### Health / Recovery
+
+- Total kcal burned: 108
+
+**Week 3 · Day 1**
+Finished: 2026-12-28 09:58:10
+
+### Squat (Paused)
+
+  Set 1: 142.5kg x 4 @ RPE 7 [target RPE: 6.5-7.5] [est_stress=263, real_stress=263]
+  Set 2: 142.5kg x 4 @ RPE 7.5 [target RPE: 6.5-7.5] [est_stress=263, real_stress=296]
+  Set 3: 142.5kg x 4 @ RPE 7.5 [target RPE: 6.5-7.5] [est_stress=263, real_stress=296]
+
+### Bench Press (Paused)
+
+  Set 1: 110.0kg x 5 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=262, real_stress=238]
+  Set 2: 112.5kg x 5 @ RPE 8 [target RPE: 6.5-7.5] [est_stress=280, real_stress=351]
+  Set 3: 110.0kg x 5 @ RPE 7.5 [target RPE: 6.5-7.5] [est_stress=262, real_stress=295]
+
+### Pull-Up (Weighted)
+
+  Set 1: 22.5kg x 5 @ RPE 7.5 [target RPE: 7-8]
+  Set 2: 22.5kg x 5 @ RPE 8 [target RPE: 7-8]
+  Set 3: 22.5kg x 5 @ RPE 8.5 [target RPE: 7-8]
+
+### Cable Crunch
+
+  Set 1: 86.5kg x 17 @ RPE 8.5 [target: 12 reps, target RPE: 7-8]
+  Set 2: 86.5kg x 12 @ RPE 7.5 [target RPE: 7-8]
+  Set 3: 86.5kg x 13 @ RPE 7.5 [target: 12 reps, target RPE: 7-8]
+
 ## 2026-12-26
 
 ### Health / Recovery
