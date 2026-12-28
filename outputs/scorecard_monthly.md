@@ -82,15 +82,15 @@ Comparison baseline: 2026-11
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Days with data | 27 | 30 | ↓ 3 |
-| Avg steps/day | 8547 | 9469 | ↓ 922 |
-| Avg distance/day | 7.02km | 7.80km | ↓ 0.78km |
-| Avg kcal/day | 2547 | 2604 | ↓ 57 |
-| Avg bodyweight | 81.7kg | 80.7kg | ↑ 1kg |
-| Avg resting HR | 47.1bpm | 46.3bpm | ↑ 0.8bpm |
-| Avg sleep | 6.43h | 6.82h | ↓ 0.39h |
+| Days with data | 28 | 30 | ↓ 2 |
+| Avg steps/day | 8765 | 9469 | ↓ 704 |
+| Avg distance/day | 7.20km | 7.80km | ↓ 0.60km |
+| Avg kcal/day | 2544 | 2604 | ↓ 60 |
+| Avg bodyweight | 81.8kg | 80.7kg | ↑ 1kg |
+| Avg resting HR | 47bpm | 46.3bpm | ↑ 0.6bpm |
+| Avg sleep | 6.49h | 6.82h | ↓ 0.33h |
 
-- Latest health date in period: 2026-12-27
+- Latest health date in period: 2026-12-28
 
 ## 2026-11
 
