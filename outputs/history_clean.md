@@ -3,6 +3,44 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2026-12-29
+
+### Health / Recovery
+
+- Total kcal burned: 108
+
+**Week 3 · Day 2**
+Finished: 2026-12-29 15:05:10
+
+### Sumo Deadlift (Barbell)
+
+  Set 1: 175.0kg x 4 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=389, real_stress=352]
+
+### Sumo Deadlift (Paused)
+
+  Set 1: 170.0kg x 3 @ RPE 6.5 [target RPE: 6.5-7.5] [est_stress=267, real_stress=242]
+  Set 2: 170.0kg x 3 @ RPE 7 [target RPE: 6.5-7.5] [est_stress=267, real_stress=267]
+
+### Incline Bench Press (Dumbbell)
+
+  Set 1: 45.0kg x 7 @ RPE 6.5 [target RPE: 7-8] [est_stress=28, real_stress=23]
+  Set 2: 45.0kg x 7 @ RPE 7 [target RPE: 7-8] [est_stress=28, real_stress=25]
+  Set 3: 45.0kg x 8 @ RPE 7.5 [target: 7 reps, target RPE: 7-8] [est_stress=28, real_stress=32]
+
+### Seated Row (Cable)
+
+  Set 1: 63.5kg x 10 @ RPE 7 [target RPE: 7-8]
+  Set 2: 63.5kg x 10 @ RPE 7.5 [target RPE: 7-8]
+  Set 3: 63.5kg x 10 @ RPE 7 [target RPE: 7-8]
+
+### Lateral Raise (Cable)
+
+Exercise notes: Used the other handle that you wrap around the wrist, it's easier hence the RPE
+
+  Set 1: 14.0kg x 15 @ RPE 8 [target RPE: 7-8]
+  Set 2: 14.0kg x 15 @ RPE 8 [target RPE: 7-8]
+  Set 3: 14.0kg x 15 @ RPE 8.5 [target RPE: 7-8]
+
 ## 2026-12-28
 
 ### Health / Recovery
