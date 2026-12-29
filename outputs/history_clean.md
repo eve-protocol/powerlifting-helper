@@ -7,7 +7,12 @@
 
 ### Health / Recovery
 
-- Total kcal burned: 108
+- Steps: 12278
+- Distance: 9.95 km
+- Total kcal burned: 2746
+- Weight: 82.9 kg
+- Resting heart rate: 46 bpm
+- Sleep: 7.58 h asleep (7.95 h in bed, deep 1.28 h, REM 1.10 h, awake 0.37 h)
 
 **Week 3 · Day 1**
 Finished: 2026-12-28 09:58:10

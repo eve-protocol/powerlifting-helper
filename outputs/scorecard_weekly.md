@@ -8926,12 +8926,12 @@ Comparison baseline: April 590 - 1 Calibration / Week 3
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
 | Days with data | 6 | 1 | ↑ 5 |
-| Avg steps/day | 10000 | - | n/a |
-| Avg distance/day | 8.17km | - | n/a |
-| Avg kcal/day | 2690 | 108 | ↑ 2582 |
-| Avg bodyweight | 79.1kg | - | n/a |
-| Avg resting HR | 44.8bpm | - | n/a |
-| Avg sleep | 5.81h | - | n/a |
+| Avg steps/day | 10000 | 12278 | ↓ 2278 |
+| Avg distance/day | 8.17km | 9.95km | ↓ 1.78km |
+| Avg kcal/day | 2690 | 2746 | ↓ 56 |
+| Avg bodyweight | 79.1kg | 82.9kg | ↓ 3.8kg |
+| Avg resting HR | 44.8bpm | 46bpm | ↓ 1.2bpm |
+| Avg sleep | 5.81h | 7.58h | ↓ 1.77h |
 
 - Latest health date in period: 2026-10-24
 
@@ -8990,12 +8990,12 @@ Comparison baseline: April 590 - 1 Calibration / Week 2
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
 | Days with data | 1 | 6 | ↓ 5 |
-| Avg steps/day | - | 10455 | n/a |
-| Avg distance/day | -km | 8.63km | n/a |
-| Avg kcal/day | 108 | 2762 | ↓ 2654 |
-| Avg bodyweight | -kg | 81.8kg | n/a |
-| Avg resting HR | -bpm | 47.3bpm | n/a |
-| Avg sleep | -h | 6.59h | n/a |
+| Avg steps/day | 12278 | 10455 | ↑ 1823 |
+| Avg distance/day | 9.95km | 8.63km | ↑ 1.32km |
+| Avg kcal/day | 2746 | 2762 | ↓ 16 |
+| Avg bodyweight | 82.9kg | 81.8kg | ↑ 1.1kg |
+| Avg resting HR | 46bpm | 47.3bpm | ↓ 1.3bpm |
+| Avg sleep | 7.58h | 6.59h | ↑ 0.99h |
 
 - Latest health date in period: 2026-12-28
 
