@@ -1,6 +1,6 @@
 # Last 12 Weeks Training History
 
-**Period:** 2026-10-12 to 2026-12-29
+**Period:** 2026-10-12 to 2026-12-30
 ---
 
 ## Format Guide
@@ -22,7 +22,7 @@
 
 | Week | Squat Sets | Bench Sets | Deadlift Sets |
 |------|------------|------------|---------------|
-| 2026-W53 | 3 (-6) | 6 (-7) | 3 (-5) |
+| 2026-W53 | 6 (-3) | 10 (-3) | 3 (-5) |
 | 2026-W52 | 9 (+1) | 13 (+2) | 8 (=) |
 | 2026-W51 | 8 (-1) | 11 (+1) | 8 (+2) |
 | 2026-W50 | 9 (+1) | 10 (-3) | 6 (-2) |
@@ -40,7 +40,7 @@
 ```
 Week       │ Squat Volume      │ Bench Volume      │ Deadlift Volume
 ───────────┼───────────────────┼───────────────────┼───────────────────
-2026-W53  │   1704kg (-4160) │   2650kg (-4596) │   1720kg (-4790)
+2026-W53  │   4084kg (-1780) │   5476kg (-1770) │   1720kg (-4790)
 2026-W52  │   5864kg  (+933) │   7246kg (+1501) │   6510kg (+1015)
 2026-W51  │   4931kg (+1658) │   5745kg (+2582) │   5495kg (+2900)
 2026-W50  │   3273kg (-1253) │   3163kg (-1930) │   2595kg (-2777)
@@ -59,7 +59,7 @@ Week       │ Squat Volume      │ Bench Volume      │ Deadlift Volume
 ```
 Week       │ Squat Est Stress │ Bench Est Stress │ Deadlift Est Stress
 ───────────┼──────────────────┼──────────────────┼─────────────────────
-2026-W53  │     782 (-2029) │     886 (-2222) │     924 (-2257)
+2026-W53  │    2057  (-754) │    2368  (-740) │     924 (-2257)
 2026-W52  │    2811  (+786) │    3108  (+853) │    3181  (+793)
 2026-W51  │    2025  (+847) │    2255 (+1032) │    2388 (+1351)
 2026-W50  │    1178  (-940) │    1223 (-1153) │    1037 (-1500)
@@ -78,7 +78,7 @@ Week       │ Squat Est Stress │ Bench Est Stress │ Deadlift Est Stress
 ```
 Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 ───────────┼───────────────────┼───────────────────┼──────────────────────
-2026-W53  │     847 (-2067) │     959 (-2028) │     862 (-2742)
+2026-W53  │    2107  (-807) │    2485  (-502) │     862 (-2742)
 2026-W52  │    2914 (+2101) │    2987  (+891) │    3604 (+1458)
 2026-W51  │     813  (-195) │    2096 (+1011) │    2146 (+1935)
 2026-W50  │    1008 (-1356) │    1085 (-1591) │     211 (-2772)
@@ -96,7 +96,7 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 
 **Squat Volume (kg)**
 ```
-2026-W53 │█████░░░░░░░░░░░░░░░░░░░░│ 1,704kg
+2026-W53 │██████████████░░░░░░░░░░░│ 4,084kg
 2026-W52 │████████████████████░░░░░│ 5,864kg
 2026-W51 │█████████████████░░░░░░░░│ 4,931kg
 2026-W50 │███████████░░░░░░░░░░░░░░│ 3,273kg
@@ -112,7 +112,7 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 
 **Bench Volume (kg)**
 ```
-2026-W53 │█████████░░░░░░░░░░░░░░░░│ 2,650kg
+2026-W53 │██████████████████░░░░░░░│ 5,476kg
 2026-W52 │█████████████████████████│ 7,246kg
 2026-W51 │███████████████████░░░░░░│ 5,745kg
 2026-W50 │██████████░░░░░░░░░░░░░░░│ 3,163kg
@@ -148,8 +148,8 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 
 ## 2026-W53
 
-**Weekly Summary:** Squat: 3 sets / 1,704kg | Bench: 6 sets / 2,650kg | Deadlift: 3 sets / 1,720kg
-**Stress Summary:** Squat est/real: 782/847 | Bench est/real: 886/959 | Deadlift est/real: 924/862
+**Weekly Summary:** Squat: 6 sets / 4,084kg | Bench: 10 sets / 5,476kg | Deadlift: 3 sets / 1,720kg
+**Stress Summary:** Squat est/real: 2057/2107 | Bench est/real: 2368/2485 | Deadlift est/real: 924/862
 
 ### 2026-12-28 (Monday)
 
@@ -215,6 +215,28 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 - Set 1: 15 × 14kg @ RPE 8 [target_reps=15, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 - Set 2: 15 × 14kg @ RPE 8 [target_reps=15, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 - Set 3: 15 × 14kg @ RPE 8.5 [target_reps=15, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+### 2026-12-30 (Wednesday)
+
+### Health / Recovery
+
+- Total kcal burned: 108
+
+**Squat (Low Bar)**
+- Set 1: 4 × 160kg @ RPE 8 [target_reps=4, target_intensity=[7.5, 8]RPE_range; est_stress=443; real_stress=466]
+- Set 2: 6 × 145kg @ RPE 6.5 [target_reps=6, target_intensity=[6.5, 7.5]RPE_range; est_stress=416; real_stress=377]
+- Set 3: 6 × 145kg @ RPE 7 [target_reps=6, target_intensity=[6.5, 7.5]RPE_range; est_stress=416; real_stress=416]
+
+**Bench Press (Barbell)**
+- Set 1: 4 × 122kg @ RPE 7.5 [target_reps=4, target_intensity=[7.5, 8]RPE_range; est_stress=340; real_stress=322]
+- Set 2: 7 × 110kg @ RPE 6.5 [target_reps=7, target_intensity=[6.5, 7.5]RPE_range; est_stress=367; real_stress=333]
+- Set 3: 7 × 112kg @ RPE 7.5 [target_reps=7, target_intensity=[6.5, 7.5]RPE_range; est_stress=387; real_stress=436]
+- Set 4: 7 × 112kg @ RPE 7.5 [target_reps=7, target_intensity=[6.5, 7.5]RPE_range; est_stress=387; real_stress=436]
+
+**Pull-Up (Weighted)**
+- Set 1: 4 × 27kg @ RPE 7.5 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 4 × 27kg @ RPE 8 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 4 × 27kg @ RPE 8 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 
 ---
 

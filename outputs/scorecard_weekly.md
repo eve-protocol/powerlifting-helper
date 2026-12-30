@@ -8860,46 +8860,46 @@ Comparison baseline: April 590 - 1 Calibration / Week 3
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 3 | 1 | ↑ 2 |
-| Total sets | 5 | 3 | ↑ 2 |
+| Sessions | 3 | 2 | ↑ 1 |
+| Total sets | 5 | 6 | ↓ 1 |
 | Avg sets/session | 1.67 | 3 | ↓ 1.33 |
-| Avg RPE | 7.38 | 7.33 | ↑ 0.05 |
-| Avg load | 132kg | 142.5kg | ↓ 10.5kg |
-| Tonnage | 3610kg | 1710kg | ↑ 1900kg |
-| Avg tonnage/session | 1203.3kg | 1710kg | ↓ 506.7kg |
-| Estimated stress | 988 | 790 | ↑ 198 |
-| Real stress | 1881 | 856 | ↑ 1025 |
-| Avg est stress/session | 329 | 790 | ↓ 461 |
-| Avg real stress/session | 627 | 856 | ↓ 229 |
+| Avg RPE | 7.38 | 7.25 | ↑ 0.13 |
+| Avg load | 132kg | 146.2kg | ↓ 14.2kg |
+| Tonnage | 3610kg | 4090kg | ↓ 480kg |
+| Avg tonnage/session | 1203.3kg | 2045kg | ↓ 841.7kg |
+| Estimated stress | 988 | 2065 | ↓ 1077 |
+| Real stress | 1881 | 2116 | ↓ 235 |
+| Avg est stress/session | 329 | 1033 | ↓ 703 |
+| Avg real stress/session | 627 | 1058 | ↓ 431 |
 
 - Top single: -
 - Previous top single: -
 - Top single delta: n/a (only meaningful when the variation is comparable)
 - Top work set: 150kg x 9 @ 9.50
-- Previous top work set: 142.5kg x 4 @ 7
+- Previous top work set: 160kg x 4 @ 8
 - Top work-set delta: n/a (only meaningful when the rep scheme is comparable)
 
 ### Bench family
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 4 | 2 | ↑ 2 |
-| Total sets | 10 | 6 | ↑ 4 |
-| Avg sets/session | 2.50 | 3 | ↓ 0.50 |
-| Avg RPE | 6.67 | 7.17 | ↓ 0.50 |
-| Avg load | 96.5kg | 77.9kg | ↑ 18.6kg |
-| Tonnage | 5630.5kg | 2652.5kg | ↑ 2978kg |
-| Avg tonnage/session | 1407.6kg | 1326.2kg | ↑ 81.4kg |
-| Estimated stress | 1805 | 890 | ↑ 915 |
-| Real stress | 2481 | 963 | ↑ 1518 |
-| Avg est stress/session | 451 | 445 | ↑ 6 |
-| Avg real stress/session | 620 | 482 | ↑ 139 |
+| Sessions | 4 | 3 | ↑ 1 |
+| Total sets | 10 | 10 | → 0 |
+| Avg sets/session | 2.50 | 3.33 | ↓ 0.83 |
+| Avg RPE | 6.67 | 7.20 | ↓ 0.53 |
+| Avg load | 96.5kg | 92.5kg | ↑ 4kg |
+| Tonnage | 5630.5kg | 5487.5kg | ↑ 143kg |
+| Avg tonnage/session | 1407.6kg | 1829.2kg | ↓ 421.6kg |
+| Estimated stress | 1805 | 2386 | ↓ 581 |
+| Real stress | 2481 | 2505 | ↓ 24 |
+| Avg est stress/session | 451 | 795 | ↓ 344 |
+| Avg real stress/session | 620 | 835 | ↓ 215 |
 
 - Top single: -
 - Previous top single: -
 - Top single delta: n/a (only meaningful when the variation is comparable)
 - Top work set: 117.5kg x 3 @ 6
-- Previous top work set: 112.5kg x 5 @ 8
+- Previous top work set: 122.5kg x 4 @ 7.50
 - Top work-set delta: n/a (only meaningful when the rep scheme is comparable)
 
 ### Deadlift family
@@ -8929,10 +8929,10 @@ Comparison baseline: April 590 - 1 Calibration / Week 3
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Days with data | 6 | 2 | ↑ 4 |
+| Days with data | 6 | 3 | ↑ 3 |
 | Avg steps/day | 10000 | 8754 | ↑ 1246 |
 | Avg distance/day | 8.17km | 7.13km | ↑ 1.04km |
-| Avg kcal/day | 2690 | 2594 | ↑ 96 |
+| Avg kcal/day | 2690 | 1765 | ↑ 925 |
 | Avg bodyweight | 79.1kg | 82.4kg | ↓ 3.3kg |
 | Avg resting HR | 44.8bpm | 45.5bpm | ↓ 0.7bpm |
 | Avg sleep | 5.81h | 6.21h | ↓ 0.40h |
@@ -8947,47 +8947,47 @@ Comparison baseline: April 590 - 1 Calibration / Week 2
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 1 | 3 | ↓ 2 |
-| Total sets | 3 | 9 | ↓ 6 |
+| Sessions | 2 | 3 | ↓ 1 |
+| Total sets | 6 | 9 | ↓ 3 |
 | Avg sets/session | 3 | 3 | → 0 |
-| Avg RPE | 7.33 | 6.94 | ↑ 0.39 |
-| Avg load | 142.5kg | 146.9kg | ↓ 4.4kg |
-| Tonnage | 1710kg | 5870kg | ↓ 4160kg |
-| Avg tonnage/session | 1710kg | 1956.7kg | ↓ 246.7kg |
-| Estimated stress | 790 | 2820 | ↓ 2029 |
-| Real stress | 856 | 2923 | ↓ 2067 |
-| Avg est stress/session | 790 | 940 | ↓ 150 |
-| Avg real stress/session | 856 | 974 | ↓ 118 |
+| Avg RPE | 7.25 | 6.94 | ↑ 0.31 |
+| Avg load | 146.2kg | 146.9kg | ↓ 0.7kg |
+| Tonnage | 4090kg | 5870kg | ↓ 1780kg |
+| Avg tonnage/session | 2045kg | 1956.7kg | ↑ 88.3kg |
+| Estimated stress | 2065 | 2820 | ↓ 754 |
+| Real stress | 2116 | 2923 | ↓ 808 |
+| Avg est stress/session | 1033 | 940 | ↑ 93 |
+| Avg real stress/session | 1058 | 974 | ↑ 83 |
 
 - Top single: -
 - Previous top single: -
 - Top single delta: n/a (only meaningful when the variation is comparable)
-- Top work set: 142.5kg x 4 @ 7
+- Top work set: 160kg x 4 @ 8
 - Previous top work set: 155kg x 4 @ 7.50
-- Top work-set delta: ↓ 12.5kg (only meaningful when the rep scheme is comparable)
+- Top work-set delta: ↑ 5kg (only meaningful when the rep scheme is comparable)
 
 ### Bench family
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Sessions | 2 | 4 | ↓ 2 |
-| Total sets | 6 | 13 | ↓ 7 |
-| Avg sets/session | 3 | 3.25 | ↓ 0.25 |
-| Avg RPE | 7.17 | 7.25 | ↓ 0.08 |
-| Avg load | 77.9kg | 96.2kg | ↓ 18.3kg |
-| Tonnage | 2652.5kg | 7257.5kg | ↓ 4605kg |
-| Avg tonnage/session | 1326.2kg | 1814.4kg | ↓ 488.2kg |
-| Estimated stress | 890 | 3124 | ↓ 2234 |
-| Real stress | 963 | 2998 | ↓ 2034 |
-| Avg est stress/session | 445 | 781 | ↓ 336 |
-| Avg real stress/session | 482 | 749 | ↓ 268 |
+| Sessions | 3 | 4 | ↓ 1 |
+| Total sets | 10 | 13 | ↓ 3 |
+| Avg sets/session | 3.33 | 3.25 | ↑ 0.08 |
+| Avg RPE | 7.20 | 7.25 | ↓ 0.05 |
+| Avg load | 92.5kg | 96.2kg | ↓ 3.7kg |
+| Tonnage | 5487.5kg | 7257.5kg | ↓ 1770kg |
+| Avg tonnage/session | 1829.2kg | 1814.4kg | ↑ 14.8kg |
+| Estimated stress | 2386 | 3124 | ↓ 738 |
+| Real stress | 2505 | 2998 | ↓ 492 |
+| Avg est stress/session | 795 | 781 | ↑ 14 |
+| Avg real stress/session | 835 | 749 | ↑ 86 |
 
 - Top single: -
 - Previous top single: -
 - Top single delta: n/a (only meaningful when the variation is comparable)
-- Top work set: 112.5kg x 5 @ 8
+- Top work set: 122.5kg x 4 @ 7.50
 - Previous top work set: 120kg x 4 @ 7.50
-- Top work-set delta: n/a (only meaningful when the rep scheme is comparable)
+- Top work-set delta: ↑ 2.5kg (only meaningful when the rep scheme is comparable)
 
 ### Deadlift family
 
@@ -9016,15 +9016,15 @@ Comparison baseline: April 590 - 1 Calibration / Week 2
 
 | Metric | Current | Previous | Delta |
 |---|---:|---:|---:|
-| Days with data | 2 | 6 | ↓ 4 |
+| Days with data | 3 | 6 | ↓ 3 |
 | Avg steps/day | 8754 | 10455 | ↓ 1701 |
 | Avg distance/day | 7.13km | 8.63km | ↓ 1.50km |
-| Avg kcal/day | 2594 | 2762 | ↓ 168 |
+| Avg kcal/day | 1765 | 2762 | ↓ 997 |
 | Avg bodyweight | 82.4kg | 81.8kg | ↑ 0.6kg |
 | Avg resting HR | 45.5bpm | 47.3bpm | ↓ 1.8bpm |
 | Avg sleep | 6.21h | 6.59h | ↓ 0.38h |
 
-- Latest health date in period: 2026-12-29
+- Latest health date in period: 2026-12-30
 
 ## April 590 - 1 Calibration / Week 2
 
