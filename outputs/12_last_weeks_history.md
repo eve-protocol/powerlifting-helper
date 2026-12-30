@@ -186,7 +186,12 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 
 ### Health / Recovery
 
-- Total kcal burned: 108
+- Steps: 5230
+- Distance: 4.31 km
+- Total kcal burned: 2442
+- Weight: 81.9 kg
+- Resting heart rate: 45 bpm
+- Sleep: 4.83 h asleep (5.40 h in bed, deep 0.70 h, REM 0.27 h, awake 0.57 h)
 
 **Sumo Deadlift (Barbell)**
 - Set 1: 4 × 175kg @ RPE 6.5 [target_reps=4, target_intensity=[6.5, 7.5]RPE_range; est_stress=389; real_stress=352]
