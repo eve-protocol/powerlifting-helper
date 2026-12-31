@@ -1,7 +1,7 @@
 # Historical RPE Tables
 
 Source: `values/history.json` parsed workout sets. Cells show best kg for exact (reps, integer RPE), with staleness emoji for the date of that best.
-Reference date: 2026-12-30
+Reference date: 2026-12-31
 
 > Legend: 🟢 <3mo • 🟡 3-6mo • 🟠 6-9mo • 🔴 9-12mo • 🟣 >1yr
 
@@ -255,7 +255,7 @@ Reference date: 2026-12-30
 |---|---|---|---|---|---|
 | 1 | - | - | 145.0 🟣 | 142.5 🟣 | 140.0 🟣 |
 | 2 | - | - | - | 120.0 🟣 | - |
-| 3 | - | 140.0 🔴 | - | - | - |
+| 3 | - | 140.0 🟣 | - | - | - |
 | 4 | - | - | - | 130.0 🟣 | 122.5 🟣 |
 | 5 | - | - | 140.0 🔴 | 140.0 🔴 | 120.0 🔴 |
 | 6 | - | - | 147.5 🟢 | 145.0 🟢 | 145.0 🟢 |

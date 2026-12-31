@@ -1,6 +1,6 @@
 # Last 12 Weeks Training History
 
-**Period:** 2026-10-12 to 2026-12-30
+**Period:** 2026-10-12 to 2026-12-31
 ---
 
 ## Format Guide
@@ -242,6 +242,43 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 - Set 1: 4 × 27kg @ RPE 7.5 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 - Set 2: 4 × 27kg @ RPE 8 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 - Set 3: 4 × 27kg @ RPE 8 [target_reps=4, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+### 2026-12-31 (Thursday)
+
+### Health / Recovery
+
+- Total kcal burned: 108
+
+**Hip Thrust (Machine)**
+- Set 1: 10 × 186kg @ RPE 6.5 [target_reps=10, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 10 × 186kg @ RPE 7 [target_reps=10, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 10 × 186kg @ RPE 7 [target_reps=10, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+
+**Leg Extension**
+- Set 1: 12 × 105kg @ RPE 7 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 105kg @ RPE 6.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 12 × 112kg @ RPE 7.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Hip Adductor (Machine)**
+- Set 1: 12 × 60kg @ RPE 7.5 [target_reps=12, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 60kg @ RPE 8.5 [target_reps=12, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 12 × 60kg @ RPE 8.5 [target_reps=12, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
+
+**Tricep Pushdown (Cable)**
+- Set 1: 12 × 62kg @ RPE 8 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 12 × 62kg @ RPE 7.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 12 × 62kg @ RPE 7.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Chest Fly (Machine)**
+- Exercise notes: So tired on this one, might be because I did it super set with the hammer curls.
+- Set 1: 12 × 45kg @ RPE 8.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 8 × 45kg @ RPE 8 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 8 × 40kg @ RPE 8.5 [target_reps=12, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+
+**Hammer Curl (Dumbbell)**
+- Set 1: 10 × 35kg @ RPE 6.5 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 2: 10 × 35kg @ RPE 7 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
+- Set 3: 10 × 40kg @ RPE 8 [target_reps=10, target_intensity=[7, 8]RPE_range; est_stress=-; real_stress=-]
 
 ---
 
