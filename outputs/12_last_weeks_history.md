@@ -247,7 +247,12 @@ Week       │ Squat Real Stress │ Bench Real Stress │ Deadlift Real Stress
 
 ### Health / Recovery
 
-- Total kcal burned: 108
+- Steps: 4219
+- Distance: 3.53 km
+- Total kcal burned: 1750
+- Weight: 82.1 kg
+- Resting heart rate: 46 bpm
+- Sleep: 7.07 h asleep (7.25 h in bed, deep 0.63 h, REM 1.90 h, awake 0.18 h)
 
 **Hip Thrust (Machine)**
 - Set 1: 10 × 186kg @ RPE 6.5 [target_reps=10, target_intensity=[6, 7.5]RPE_range; est_stress=-; real_stress=-]
