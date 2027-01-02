@@ -3,6 +3,38 @@
 *Auto-generated from history.json - uses archived_* fields only*
 *Stress score uses rolling actual-single references, not e1RM*
 
+## 2027-01-02
+
+### Health / Recovery
+
+- Total kcal burned: 108
+
+**Week 3 · Day 5**
+Finished: 2027-01-02 10:21:31
+
+### Sumo Deadlift (Barbell)
+
+  Set 1: 185.0kg x 4 @ RPE 8 [target RPE: 7.5-8] [est_stress=546, real_stress=574]
+  Set 2: 170.0kg x 6 @ RPE 7 [target RPE: 6.5-7.5] [est_stress=535, real_stress=535]
+  Set 3: 172.5kg x 6 @ RPE 8 [target RPE: 6.5-7.5] [est_stress=559, real_stress=698]
+
+### Romanian Deadlift (Barbell)
+
+  Set 1: 140.0kg x 7 @ RPE 7.5 [target RPE: 6-7.5] [est_stress=332, real_stress=392]
+  Set 2: 140.0kg x 7 @ RPE 8 [target RPE: 6-7.5] [est_stress=332, real_stress=436]
+
+### Squat (Low Bar)
+
+  Set 1: 150.0kg x 4 @ RPE 6.5 [target RPE: 6-7] [est_stress=278, real_stress=278]
+  Set 2: 150.0kg x 4 @ RPE 6 [target RPE: 6-7] [est_stress=278, real_stress=250]
+  Set 3: 155.0kg x 4 @ RPE 7 [target RPE: 6-7] [est_stress=307, real_stress=339]
+
+### Larsen Press (Barbell)
+
+  Set 1: 110.0kg x 6 @ RPE 6.5 [target RPE: 6-7.5] [est_stress=300, real_stress=285]
+  Set 2: 110.0kg x 6 @ RPE 6 [target RPE: 6-7.5] [est_stress=300, real_stress=256]
+  Set 3: 112.5kg x 6 @ RPE 7 [target RPE: 6-7.5] [est_stress=321, real_stress=337]
+
 ## 2026-12-31
 
 ### Health / Recovery
